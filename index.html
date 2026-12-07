@@ -35,7 +35,7 @@ h1,h2,h3{font-family:Oswald,Impact,sans-serif;font-weight:700;line-height:1.1}
 
 /* Varal de luzes */
 .luzes{position:relative;height:46px;overflow:hidden}
-.luzes svg{position:absolute;left:0;top:0;width:100%;height:46px}
+.luzes svg{position:absolute;left:0;top:0;width:100%;height:46px;overflow:visible}
 .luzes .l{animation:pisca 2.2s ease-in-out infinite}
 @keyframes pisca{50%{opacity:.35}}
 
@@ -54,6 +54,7 @@ h1,h2,h3{font-family:Oswald,Impact,sans-serif;font-weight:700;line-height:1.1}
 .hero .wrap{z-index:1}
 .logo{width:min(400px,84%);margin:8px auto 0;filter:drop-shadow(0 10px 26px rgba(0,0,0,.6))}
 .hero h1{font-size:clamp(38px,9vw,58px);margin:18px auto 0;max-width:640px;text-wrap:balance;text-shadow:0 4px 18px rgba(0,0,0,.5)}
+.hero .sub strong{color:var(--gold2);letter-spacing:.03em}
 .hero .sub{font-size:20px;color:#E6DFCF;max-width:520px;margin:14px auto 0;text-wrap:pretty}
 
 /* Etiqueta de presente */
@@ -64,13 +65,17 @@ h1,h2,h3{font-family:Oswald,Impact,sans-serif;font-weight:700;line-height:1.1}
 .tag .furo{position:absolute;left:50%;top:9px;width:12px;height:12px;border-radius:50%;background:var(--bg);transform:translateX(-50%);box-shadow:0 0 0 2px var(--gold)}
 .tag .a{display:block;font-size:14px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;margin-top:12px;opacity:.85}
 .tag .v{display:block;font-family:Oswald,sans-serif;font-weight:700;font-size:clamp(48px,12vw,66px);line-height:1;letter-spacing:.01em}
+.tag .v small{font-size:.42em;font-weight:600;letter-spacing:.02em}
+.tag .v2{display:block;font-family:Oswald,sans-serif;font-weight:700;font-size:clamp(30px,7.4vw,40px);letter-spacing:.14em;line-height:1.05;color:#FFE3A0}
 .tag .b{display:block;font-size:15px;font-weight:600;margin-top:4px;color:#FFE3A0}
 
 .timer{display:flex;justify-content:center;gap:8px;margin:0 auto 26px}
 .timer div{width:74px;background:rgba(12,23,19,.75);border:1px solid var(--line);border-radius:12px;padding:8px 4px}
 .timer b{display:block;font-family:Oswald,sans-serif;font-size:32px;line-height:1.1}
 .timer span{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
-.micro{text-align:center;font-size:15px;color:var(--muted);margin-top:12px}
+.micro{display:flex;align-items:center;justify-content:center;gap:8px;font-size:15px;color:var(--muted);margin-top:12px}
+.ic{width:20px;height:20px;flex:none}
+.micro .ic{width:17px;height:17px;color:var(--gold)}
 
 /* Seções */
 section{padding:62px 0;position:relative}
@@ -117,7 +122,8 @@ h2{font-size:clamp(32px,7vw,44px);text-align:center;text-wrap:balance}
 .ingresso ul{list-style:none;padding:8px 22px 18px}
 .ingresso li{display:grid;grid-template-columns:34px 1fr;gap:10px;padding:14px 0;border-bottom:2px dashed #DDD3BF;font-size:18px;line-height:1.4}
 .ingresso li:last-child{border-bottom:0}
-.ingresso li span{font-size:22px;line-height:1.2}
+.ingresso li span{color:var(--red);padding-top:1px}
+.ingresso li .ic{width:24px;height:24px}
 .ingresso li b{color:var(--red2)}
 .ingresso::before,.ingresso::after{content:"";position:absolute;top:56px;width:26px;height:26px;border-radius:50%;background:var(--bg2)}
 .ingresso::before{left:-13px}.ingresso::after{right:-13px}
@@ -141,18 +147,18 @@ footer p+p{margin-top:6px}
 <div id="neve" aria-hidden="true"></div>
 
 <header class="hero">
-  <div class="luzes" aria-hidden="true"><svg id="varal1" viewBox="0 0 400 46" preserveAspectRatio="none"></svg></div>
+  <div class="luzes" aria-hidden="true"><svg id="varal1"></svg></div>
   <div class="wrap">
     <img class="logo" src="images/logo.webp" alt="Natal do Baixista 2026">
-    <h1>Saia das primeiras casas e vire o ano <span class="gold">groovando</span></h1>
-    <p class="sub">Dia 21/12, às 20h, o Diego Randi abre o combo de Natal. A condição especial sai só no grupo oficial.</p>
+    <h1>Saia das primeiras casas e vire o ano <span class="gold">groovando e tocando slap</span></h1>
+    <p class="sub">Dia 21 de Dezembro. Só no <strong>GRUPO OFICIAL</strong>.</p>
 
     <div class="tag">
       <span class="fio"></span>
       <div class="corpo"><span class="furo"></span>
-        <span class="a">Presente de Natal</span>
-        <span class="v">+ R$ 400</span>
-        <span class="b">de desconto, só pra quem estiver no grupo</span>
+        <span class="a">Presente de Natal:</span>
+        <span class="v">+ R$400,00 <small>de</small></span>
+        <span class="v2">DESCONTO</span>
       </div>
     </div>
 
@@ -164,7 +170,7 @@ footer p+p{margin-top:6px}
     </div>
 
     <a class="cta" href="https://chat.whatsapp.com/IqwqwAn1Yht4Gr4zr0JlvW" target="_blank" rel="noopener">Quero entrar no grupo<small>Gratuito · leva 5 segundos</small></a>
-    <p class="micro">🔒 Fora do grupo, você não vê a condição.</p>
+    <p class="micro"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>Fora do grupo, você não tem acesso.</p>
   </div>
 </header>
 
@@ -216,7 +222,7 @@ footer p+p{margin-top:6px}
         <p>Tenta, tenta, e não estala.</p>
       </div>
     </div>
-    <p class="fecho">Se marcou um, <span class="gold">o grupo é pra você.</span></p>
+    <p class="fecho">Se identificou? <span class="gold">Então entra no grupo!</span></p>
   </div>
 </section>
 
@@ -250,9 +256,9 @@ footer p+p{margin-top:6px}
       <div class="tag">
         <span class="fio"></span>
         <div class="corpo"><span class="furo"></span>
-          <span class="a">No combo de Natal</span>
-          <span class="v">+ R$ 400</span>
-          <span class="b">de desconto · valor revelado dia 21</span>
+          <span class="a">No combo de Natal:</span>
+          <span class="v">+ R$400,00 <small>de</small></span>
+          <span class="v2">DESCONTO</span>
         </div>
       </div>
     </div>
@@ -281,18 +287,18 @@ footer p+p{margin-top:6px}
     <div class="ingresso">
       <div class="topo"><span>GRUPO OFICIAL</span><b>21/12 · 20H</b></div>
       <ul>
-        <li><span>🔒</span><div><b>Só no grupo.</b> A condição não sai em anúncio nem post.</div></li>
-        <li><span>⏳</span><div><b>Até 27/12, às 23h59.</b> Depois, acaba.</div></li>
-        <li><span>📌</span><div><b>Fixe o grupo</b> e ligue as notificações.</div></li>
-        <li><span>🚪</span><div><b>Não saia até o dia 21.</b> Quem sai, perde o acesso.</div></li>
-        <li><span>🎁</span><div><b>Entrar é gratuito.</b> Sem compromisso.</div></li>
+        <li><span><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></span><div><b>Só no grupo.</b> A condição não sai em anúncio nem post.</div></li>
+        <li><span><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><div><b>Até 27/12, às 23h59.</b> Depois, acaba.</div></li>
+        <li><span><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 17v5"/><path d="M9 3h6l-1 6 3 3v2H7v-2l3-3z"/></svg></span><div><b>Fixe o grupo</b> e ligue as notificações.</div></li>
+        <li><span><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><path d="M16 17l5-5-5-5"/><path d="M21 12H9"/></svg></span><div><b>Não saia até o dia 21.</b> Quem sai, perde o acesso.</div></li>
+        <li><span><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M12 8v13"/><path d="M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7"/><path d="M7.5 8a2.5 2.5 0 0 1 0-5C10 3 12 8 12 8s2-5 4.5-5a2.5 2.5 0 0 1 0 5"/></svg></span><div><b>Entrar é gratuito.</b> Sem compromisso.</div></li>
       </ul>
     </div>
   </div>
 </section>
 
 <section class="final">
-  <div class="luzes" aria-hidden="true"><svg id="varal2" viewBox="0 0 400 46" preserveAspectRatio="none"></svg></div>
+  <div class="luzes" aria-hidden="true"><svg id="varal2"></svg></div>
   <div class="wrap reveal">
     <h2>Seu lugar no <span class="script" style="font-size:1.25em">Natal</span> do Baixista está a um clique</h2>
     <a class="cta" href="https://chat.whatsapp.com/IqwqwAn1Yht4Gr4zr0JlvW" target="_blank" rel="noopener">Quero entrar no grupo<small>Abertura: 21/12, às 20h</small></a>
@@ -321,16 +327,26 @@ footer p+p{margin-top:6px}
   }
   tick(); setInterval(tick, 1000);
 
-  // Varal de luzes
+  // Varal de luzes: desenhado na largura real, sem esticar
   var cores = ['#E8C766','#C8323A','#7BC47F','#F7DC8A','#E5372B'];
-  ['varal1','varal2'].forEach(function(id){
-    var s = document.getElementById(id), n = 14, h = '<path d="M0 8 Q 100 30 200 8 T 400 8" stroke="#2E3A33" stroke-width="2" fill="none"/>';
-    for (var i = 0; i < n; i++) {
-      var x = 14 + i * (372 / (n - 1)), t = x / 200 % 1, y = 8 + 22 * 4 * t * (1 - t) * .9 + 6, c = cores[i % cores.length];
-      h += '<g class="l" style="animation-delay:' + (i % 4) * .4 + 's"><circle cx="' + x + '" cy="' + (y + 6) + '" r="9" fill="' + c + '" opacity=".25"/><ellipse cx="' + x + '" cy="' + (y + 6) + '" rx="3.6" ry="5" fill="' + c + '"/></g>';
-    }
-    s.innerHTML = h;
-  });
+  function varal(){
+    ['varal1','varal2'].forEach(function(id){
+      var s = document.getElementById(id), W = s.getBoundingClientRect().width || innerWidth;
+      var vao = 170, n = Math.max(2, Math.round(W / vao)), passo = W / n, h = '';
+      s.setAttribute('viewBox', '0 0 ' + W + ' 46');
+      var d = 'M0 6';
+      for (var k = 0; k < n; k++) d += ' Q ' + (k * passo + passo / 2) + ' 26 ' + ((k + 1) * passo) + ' 6';
+      h += '<path d="' + d + '" stroke="#2E3A33" stroke-width="2" fill="none"/>';
+      var porVao = 5, idx = 0;
+      for (k = 0; k < n; k++) for (var j = 1; j <= porVao; j++) {
+        var t = j / (porVao + 1), x = k * passo + passo * t, y = 6 + 40 * t * (1 - t), c = cores[idx % cores.length];
+        h += '<g class="l" style="animation-delay:' + (idx % 4) * .4 + 's"><circle cx="' + x + '" cy="' + (y + 9) + '" r="9" fill="' + c + '" opacity=".22"/><ellipse cx="' + x + '" cy="' + (y + 9) + '" rx="3.6" ry="5" fill="' + c + '"/></g>';
+        idx++;
+      }
+      s.innerHTML = h;
+    });
+  }
+  varal(); addEventListener('resize', varal);
 
   // Neve
   var neve = document.getElementById('neve');
