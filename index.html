@@ -380,8 +380,8 @@ fbq('track','PageView');
 <div class="abrindo" id="abrindo" hidden>
   <div class="caixa">
     <p class="t1">Abrindo o WhatsApp...</p>
-    <p>Quando abrir, toque em <strong>"Entrar no grupo"</strong> pra confirmar sua vaga.</p>
-    <a class="cta" href="https://chat.whatsapp.com/IqwqwAn1Yht4Gr4zr0JlvW" id="abrir-de-novo">Não abriu? Toque aqui</a>
+    <p>Quando abrir, toque no <strong>botão verde</strong> pra confirmar sua entrada.</p>
+    <a class="cta" href="https://chat.whatsapp.com/IqwqwAn1Yht4Gr4zr0JlvW" id="abrir-de-novo">Não abriu? Abrir grupo</a>
     <button type="button" id="fechar-abrindo">Fechar</button>
   </div>
 </div>
@@ -402,10 +402,10 @@ fbq('track','PageView');
     e.preventDefault();
     caixa.hidden=false;
     if(android){
-      location.href='intent://chat?code='+CODIGO+'#Intent;scheme=whatsapp;package=com.whatsapp;S.browser_fallback_url='+encodeURIComponent(WEB)+';end';
+      location.href='intent://chat/?code='+CODIGO+'#Intent;scheme=whatsapp;S.browser_fallback_url='+encodeURIComponent(WEB)+';end';
     }else if(ios){
       var saiu=false; document.addEventListener('visibilitychange',function(){ if(document.hidden) saiu=true; },{once:true});
-      location.href='whatsapp://chat?code='+CODIGO;
+      location.href='whatsapp://chat/?code='+CODIGO;
       setTimeout(function(){ if(!saiu) location.href=WEB; },1500);
     }else{
       setTimeout(function(){ location.href=WEB; },300);
