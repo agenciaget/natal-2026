@@ -4,9 +4,9 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Natal do Baixista 2026 · Diego Randi</title>
-<meta name="description" content="Dia 21/12, às 20h, o Diego Randi abre o combo de Natal com mais de R$ 400 de desconto. Só no grupo oficial.">
+<meta name="description" content="Dia 21/12, às 19h, o Diego Randi abre o combo de Natal com mais de R$ 400 de desconto. Só no grupo oficial.">
 <meta property="og:title" content="Natal do Baixista 2026 · Diego Randi">
-<meta property="og:description" content="Combo de Natal com mais de R$ 400 de desconto. Abertura: 21/12, às 20h, só no grupo oficial.">
+<meta property="og:description" content="Combo de Natal com mais de R$ 400 de desconto. Abertura: 21/12, às 19h, só no grupo oficial.">
 <meta property="og:image" content="images/og-capa.jpg">
 <meta name="theme-color" content="#0C1713">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -147,6 +147,18 @@ footer p+p{margin-top:6px}
 .abrindo .t1{font:700 28px Oswald,sans-serif;margin-bottom:10px}
 .abrindo .cta{margin-top:22px}
 .abrindo button{margin-top:14px;background:none;border:0;color:#6B6256;font-size:17px;text-decoration:underline;cursor:pointer}
+.cad{position:fixed;inset:0;z-index:98;background:rgba(5,8,6,.86);display:grid;place-items:center;padding:20px}
+.cad[hidden]{display:none}
+.cad form{width:100%;max-width:440px;background:#FBF7EF;color:#1A1714;border-radius:18px;padding:28px 22px 20px;text-align:center}
+.cad .t1{font:700 28px/1.15 Oswald,sans-serif;margin-bottom:8px}
+.cad .t2{font-size:18px;line-height:1.4;color:#4A443C;margin-bottom:18px}
+.cad label{display:block;text-align:left;font-weight:700;font-size:17px;margin:12px 0 6px}
+.cad input{width:100%;font:500 20px Inter,sans-serif;padding:15px 14px;border:2px solid #D9CFBD;border-radius:12px;background:#fff;color:#1A1714}
+.cad input:focus{outline:none;border-color:#C9971F}
+.cad .erro{color:#B3261E;font-size:16px;min-height:22px;margin-top:8px;text-align:left}
+.cad .cta{margin-top:10px;width:100%;border:0;cursor:pointer}
+.cad .lgpd{font-size:13px;color:#7A7165;margin-top:12px;line-height:1.4}
+.cad .fechar{margin-top:8px;background:none;border:0;color:#6B6256;font-size:16px;text-decoration:underline;cursor:pointer}
 </style>
 <!-- Meta Pixel -->
 <script>
@@ -315,7 +327,7 @@ fbq('track','PageView');
   <div class="luzes" aria-hidden="true"><svg id="varal2"></svg></div>
   <div class="wrap reveal">
     <h2>Seu lugar no <span class="script" style="font-size:1.25em">Natal</span> do Baixista está a um clique</h2>
-    <a class="cta" href="https://chat.whatsapp.com/IqwqwAn1Yht4Gr4zr0JlvW">Quero entrar no grupo<small>Abertura: 21/12, às 20h</small></a>
+    <a class="cta" href="https://chat.whatsapp.com/IqwqwAn1Yht4Gr4zr0JlvW">Quero entrar no grupo<small>Abertura: 21/12, às 19h</small></a>
   </div>
 </section>
 
@@ -331,7 +343,7 @@ fbq('track','PageView');
 <script>
 (function(){
   // Contagem regressiva
-  var alvo = new Date('2026-12-21T20:00:00-03:00').getTime();
+  var alvo = new Date('2026-12-21T19:00:00-03:00').getTime();
   var el = {d:document.getElementById('d'),h:document.getElementById('h'),m:document.getElementById('m'),s:document.getElementById('s')};
   function p(n){return (n<10?'0':'')+n}
   function tick(){
@@ -377,6 +389,20 @@ fbq('track','PageView');
   document.querySelectorAll('.reveal').forEach(function(r){ io.observe(r); });
 })();
 </script>
+<div class="cad" id="cad" hidden>
+  <form id="form-cad" novalidate>
+    <p class="t1">Falta só um passo</p>
+    <p class="t2">Deixa seu nome e WhatsApp pra eu te mandar o aviso da abertura, e já te levo pro grupo.</p>
+    <label for="cad-nome">Seu nome</label>
+    <input id="cad-nome" name="nome" type="text" autocomplete="given-name" placeholder="Como você se chama?">
+    <label for="cad-tel">Seu WhatsApp com DDD</label>
+    <input id="cad-tel" name="telefone" type="tel" inputmode="numeric" autocomplete="tel-national" placeholder="(11) 99999-9999">
+    <p class="erro" id="cad-erro"></p>
+    <button class="cta" type="submit">Entrar no grupo</button>
+    <p class="lgpd">Seus dados são usados só para avisos do Diego Randi sobre o Natal do Baixista.</p>
+    <button type="button" class="fechar" id="cad-fechar">Fechar</button>
+  </form>
+</div>
 <div class="abrindo" id="abrindo" hidden>
   <div class="caixa">
     <p class="t1">Abrindo o WhatsApp...</p>
@@ -391,15 +417,16 @@ fbq('track','PageView');
   var CODIGO='IqwqwAn1Yht4Gr4zr0JlvW', WEB='https://chat.whatsapp.com/'+CODIGO;
   var ua=navigator.userAgent, android=/Android/i.test(ua), ios=/iPhone|iPad|iPod/i.test(ua);
   var caixa=document.getElementById('abrindo');
+  var HOOK='https://webhook.pluglead.com/webhook/69e56bad-4ba2-47ea-99f6-f753af94edb7';
+  var PLANILHA=''; // URL /exec do Apps Script da planilha de leads
+  var cad=document.getElementById('cad'), form=document.getElementById('form-cad'), erro=document.getElementById('cad-erro');
+  var nomeEl=document.getElementById('cad-nome'), telEl=document.getElementById('cad-tel');
+  function jaCadastrou(){ try{ return !!localStorage.getItem('natal26-cad'); }catch(e){ return false; } }
   function lead(){
     try{ if(localStorage.getItem('natal26-lead')) return; localStorage.setItem('natal26-lead','1'); }catch(e){}
     if(window.fbq) fbq('track','Lead',{content_name:'Grupo Natal do Baixista 2026'});
   }
-  document.addEventListener('click',function(e){
-    var a=e.target.closest('a[href*="chat.whatsapp.com"]'); if(!a) return;
-    lead();
-    if(a.id==='abrir-de-novo') return; // segunda tentativa: link normal
-    e.preventDefault();
+  function abrirGrupo(){
     caixa.hidden=false;
     if(android){
       location.href='intent://chat/?code='+CODIGO+'#Intent;scheme=whatsapp;S.browser_fallback_url='+encodeURIComponent(WEB)+';end';
@@ -410,6 +437,40 @@ fbq('track','PageView');
     }else{
       setTimeout(function(){ location.href=WEB; },300);
     }
+  }
+  // máscara simples do telefone
+  telEl.addEventListener('input',function(){
+    var d=telEl.value.replace(/\D/g,'').replace(/^55(?=\d{10,11}$)/,'').slice(0,11), r=d;
+    if(d.length>2) r='('+d.slice(0,2)+') '+d.slice(2);
+    if(d.length>7) r='('+d.slice(0,2)+') '+d.slice(2,d.length-4)+'-'+d.slice(-4);
+    telEl.value=r;
+  });
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    var nome=nomeEl.value.trim(), d=telEl.value.replace(/\D/g,'');
+    if(nome.length<2){ erro.textContent='Escreve seu nome, por favor.'; nomeEl.focus(); return; }
+    if(d.length<10||d.length>11){ erro.textContent='Confere o WhatsApp: DDD + número.'; telEl.focus(); return; }
+    erro.textContent='';
+    var q=new URLSearchParams(location.search), dados={
+      nome:nome, telefone:'55'+d, whatsapp:'55'+d, origem:'natal.diegorandi.com',
+      utm_source:q.get('utm_source')||'', utm_medium:q.get('utm_medium')||'', utm_campaign:q.get('utm_campaign')||'',
+      utm_content:q.get('utm_content')||'', utm_term:q.get('utm_term')||'', data:new Date().toISOString()
+    };
+    try{ fetch(HOOK,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(dados),keepalive:true}).catch(function(){}); }catch(x){}
+    if(PLANILHA){ try{ fetch(PLANILHA,{method:'POST',mode:'no-cors',headers:{'Content-Type':'text/plain'},body:JSON.stringify(dados),keepalive:true}).catch(function(){}); }catch(x){} }
+    try{ localStorage.setItem('natal26-cad','1'); }catch(x){}
+    lead();
+    cad.hidden=true;
+    setTimeout(abrirGrupo,250);
+  });
+  document.getElementById('cad-fechar').addEventListener('click',function(){ cad.hidden=true; });
+  document.addEventListener('click',function(e){
+    var a=e.target.closest('a[href*="chat.whatsapp.com"]'); if(!a) return;
+    if(a.id==='abrir-de-novo') return; // segunda tentativa: link normal
+    e.preventDefault();
+    if(jaCadastrou()){ abrirGrupo(); return; }
+    cad.hidden=false;
+    setTimeout(function(){ nomeEl.focus(); },50);
   });
   document.getElementById('fechar-abrindo').addEventListener('click',function(){ caixa.hidden=true; });
 })();
