@@ -150,7 +150,7 @@ footer p+p{margin-top:6px}
 .cad{position:fixed;inset:0;z-index:98;background:rgba(5,8,6,.86);display:grid;place-items:center;padding:20px}
 .cad[hidden]{display:none}
 .cad form{width:100%;max-width:440px;background:#FBF7EF;color:#1A1714;border-radius:18px;padding:28px 22px 20px;text-align:center}
-.cad .t1{font:700 28px/1.15 Oswald,sans-serif;margin-bottom:8px}
+.cad .t1{font:700 30px/1.15 Oswald,sans-serif;margin-bottom:6px}
 .cad .t2{font-size:18px;line-height:1.4;color:#4A443C;margin-bottom:18px}
 .cad label{display:block;text-align:left;font-weight:700;font-size:17px;margin:12px 0 6px}
 .cad input{width:100%;font:500 20px Inter,sans-serif;padding:15px 14px;border:2px solid #D9CFBD;border-radius:12px;background:#fff;color:#1A1714}
@@ -392,14 +392,13 @@ fbq('track','PageView');
 <div class="cad" id="cad" hidden>
   <form id="form-cad" novalidate>
     <p class="t1">Falta só um passo</p>
-    <p class="t2">Deixa seu nome e WhatsApp pra eu te mandar o aviso da abertura, e já te levo pro grupo.</p>
     <label for="cad-nome">Seu nome</label>
     <input id="cad-nome" name="nome" type="text" autocomplete="given-name" placeholder="Como você se chama?">
     <label for="cad-tel">Seu WhatsApp com DDD</label>
     <input id="cad-tel" name="telefone" type="tel" inputmode="numeric" autocomplete="tel-national" placeholder="(11) 99999-9999">
     <p class="erro" id="cad-erro"></p>
     <button class="cta" type="submit">Entrar no grupo</button>
-    <p class="lgpd">Seus dados são usados só para avisos do Diego Randi sobre o Natal do Baixista.</p>
+    <p class="lgpd">Seus dados ficam só com o Diego Randi. Nada de spam.</p>
     <button type="button" class="fechar" id="cad-fechar">Fechar</button>
   </form>
 </div>
