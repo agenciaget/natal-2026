@@ -422,7 +422,7 @@ fbq('track','PageView');
   var nomeEl=document.getElementById('cad-nome'), telEl=document.getElementById('cad-tel');
   function jaCadastrou(){ try{ return !!localStorage.getItem('natal26-cad'); }catch(e){ return false; } }
   function lead(){
-    try{ if(localStorage.getItem('natal26-lead')) return; localStorage.setItem('natal26-lead','1'); }catch(e){}
+    try{ if(localStorage.getItem('natal26-lead-cadastro')) return; localStorage.setItem('natal26-lead-cadastro','1'); }catch(e){}
     if(window.fbq) fbq('track','Lead',{content_name:'Grupo Natal do Baixista 2026'});
   }
   function abrirGrupo(){
