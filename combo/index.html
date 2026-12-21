@@ -171,6 +171,18 @@ h1{font-size:clamp(42px,7.4vw,76px);max-width:21ch;margin-inline:auto}
 .desejo p{font-size:22px;font-weight:600;max-width:34ch;margin:18px auto 30px}
 .desejo .cta{background:var(--verm);color:#fff;box-shadow:0 5px 0 #5c0d13,0 14px 28px rgba(90,50,0,.35)}
 
+/* acesso vitalício */
+.vitalicio{padding:84px 0;text-align:center}
+.selo-inf{display:grid;place-items:center;width:128px;height:128px;margin:0 auto 24px;border-radius:50%;background:var(--tinta);color:var(--ouro);box-shadow:0 0 0 8px rgba(242,201,76,.35),0 16px 34px rgba(60,40,10,.25)}
+.selo-inf svg{width:84px;height:84px;stroke-width:2.4}
+.vitalicio h2{max-width:20ch;margin-inline:auto}
+.vitalicio h2 span{display:block;color:var(--verm)}
+.vitalicio .sub{font-size:23px;font-weight:600;margin:16px auto 40px;max-width:32ch}
+.vitalicio ul{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:20px;max-width:1000px;margin:0 auto;text-align:left}
+.vitalicio li{background:#fff;border-radius:18px;padding:26px 24px;font-size:20px;line-height:1.4;box-shadow:0 10px 26px rgba(60,40,10,.12)}
+.vitalicio li svg{display:block;width:40px;height:40px;color:var(--verm);margin-bottom:12px}
+.vitalicio li strong{display:block;font:700 26px/1.15 Oswald,sans-serif;margin-bottom:6px}
+
 /* oferta */
 .oferta{position:relative;background:radial-gradient(ellipse at 50% 18%,#A81F28,#5E0E14 75%);padding:88px 0 80px;overflow:hidden}
 .oferta h2{text-align:center;max-width:22ch;margin:0 auto 66px}
@@ -264,6 +276,8 @@ footer p+p{margin-top:10px}
   .luzes li::after{top:0;bottom:0;left:16px!important;right:auto!important;width:3px;height:auto}
   .luzes li:first-child::after{top:50%}.luzes li:last-child::after{bottom:50%}
   .dupla{grid-template-columns:1fr}
+  .vitalicio{padding:68px 0}
+  .vitalicio ul{grid-template-columns:1fr}
   .passos{grid-template-columns:1fr;gap:30px;width:max-content;max-width:100%;margin-inline:auto;text-align:left}
   .passos li{display:flex;align-items:center;gap:18px}
   .passos i{margin:0;width:58px;height:58px;flex:none;font-size:25px}
@@ -281,8 +295,8 @@ footer p+p{margin-top:10px}
 
 /* abaixo do topo: o navegador só monta a seção perto de ela aparecer (alturas medidas) */
 body>section{content-visibility:auto;contain-intrinsic-size:auto var(--h)}
-.prova{--h:751px}.dor{--h:780px}.virada{--h:742px}.abre{--h:456px}#curso-groove{--h:665px}#curso-braco{--h:579px}#curso-slap{--h:659px}.desejo{--h:606px}#oferta{--h:1700px}.renato{--h:1086px}.diego{--h:677px}.duvidas{--h:691px}.final{--h:772px}
-@media (max-width:860px){.prova{--h:637px}.dor{--h:1116px}.virada{--h:758px}.abre{--h:375px}#curso-groove{--h:1205px}#curso-braco{--h:1114px}#curso-slap{--h:1003px}.desejo{--h:536px}#oferta{--h:1742px}.renato{--h:1269px}.diego{--h:858px}.duvidas{--h:774px}.final{--h:675px}}
+.prova{--h:751px}.dor{--h:780px}.virada{--h:742px}.abre{--h:456px}#curso-groove{--h:665px}#curso-braco{--h:579px}#curso-slap{--h:659px}.vitalicio{--h:640px}.desejo{--h:606px}#oferta{--h:1700px}.renato{--h:1086px}.diego{--h:677px}.duvidas{--h:691px}.final{--h:772px}
+@media (max-width:860px){.prova{--h:637px}.dor{--h:1116px}.virada{--h:758px}.abre{--h:375px}#curso-groove{--h:1205px}#curso-braco{--h:1114px}#curso-slap{--h:1003px}.vitalicio{--h:900px}.desejo{--h:536px}#oferta{--h:1742px}.renato{--h:1269px}.diego{--h:858px}.duvidas{--h:774px}.final{--h:675px}}
 </style>
 <!-- Meta Pixel -->
 <script>
@@ -306,6 +320,8 @@ fbq('track','ViewContent',{content_name:'Combo de Natal 2026',value:197,currency
   <symbol id="i-play" viewBox="0 0 24 24"><path d="M7 4.5v15l12-7.5z" fill="currentColor"/></symbol>
   <symbol id="i-volta" viewBox="0 0 24 24"><path d="M9 14 4 9l5-5"/><path d="M4 9h10a6 6 0 0 1 0 12h-3"/></symbol>
   <symbol id="i-grana" viewBox="0 0 24 24"><rect x="2" y="6" width="20" height="12" rx="2"/><circle cx="12" cy="12" r="2.6"/><path d="M6 12h.01M18 12h.01"/></symbol>
+  <symbol id="infinito" viewBox="0 0 24 24"><path d="M12 12c-2-2.6-4-4-6-4a4 4 0 0 0 0 8c2 0 4-1.4 6-4zm0 0c2 2.6 4 4 6 4a4 4 0 0 0 0-8c-2 0-4 1.4-6 4z"/></symbol>
+  <symbol id="relogio" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
   <symbol id="desce" viewBox="0 0 24 24"><path d="M12 4v15M6 13l6 6 6-6"/></symbol>
 </svg>
 
@@ -436,6 +452,19 @@ fbq('track','ViewContent',{content_name:'Combo de Natal 2026',value:197,currency
   </div>
 </section>
 
+<section class="vitalicio creme">
+  <div class="w">
+    <div class="selo-inf"><svg class="i"><use href="#infinito"/></svg></div>
+    <h2>Acesso vitalício. <span>Os 3 cursos são seus pra sempre.</span></h2>
+    <p class="sub">Você paga uma vez e nunca perde o acesso.</p>
+    <ul>
+      <li><svg class="i"><use href="#relogio"/></svg><strong>Começa quando der</strong>Hoje, em janeiro ou quando a rotina acalmar. As aulas vão estar lá.</li>
+      <li><svg class="i"><use href="#i-volta"/></svg><strong>Volta quantas vezes quiser</strong>Esqueceu uma parte? É só abrir a aula de novo.</li>
+      <li><svg class="i"><use href="#cartao"/></svg><strong>Sem mensalidade</strong>Nada de assinatura nem renovação.</li>
+    </ul>
+  </div>
+</section>
+
 <section class="desejo">
   <div class="w">
     <h2>Mesmo baixo, mesmas mãos, outro jeito de tocar</h2>
@@ -462,6 +491,7 @@ fbq('track','ViewContent',{content_name:'Combo de Natal 2026',value:197,currency
         </div>
         <a class="cta" data-checkout href="https://pay.hotmart.com/J109013836W?checkoutMode=10">Quero o Combo de Natal</a>
         <ul class="seg">
+          <li><svg class="i"><use href="#infinito"/></svg>Acesso vitalício aos 3 cursos</li>
           <li><svg class="i"><use href="#cartao"/></svg>Pix, cartão ou boleto</li>
           <li><svg class="i"><use href="#cad"/></svg>Compra segura pela Hotmart</li>
         </ul>
@@ -510,6 +540,7 @@ fbq('track','ViewContent',{content_name:'Combo de Natal 2026',value:197,currency
     <details open><summary>Sou iniciante. Serve pra mim?</summary><p>Serve. Os cursos começam do básico e sobem um degrau por vez.</p></details>
     <details><summary>Já tenho um dos três cursos. E agora?</summary><p><a data-zap href="https://api.whatsapp.com/send?phone=5531995453763&text=Ol%C3%A1!%20J%C3%A1%20tenho%20um%20dos%20cursos%20do%20Combo%20de%20Natal.%20Qual%20%C3%A9%20a%20melhor%20op%C3%A7%C3%A3o%20pra%20mim%3F">Chama a equipe no WhatsApp</a> antes de comprar, que a gente te passa a melhor opção.</p></details>
     <details><summary>Funciona com baixo de 5 ou 6 cordas?</summary><p>Funciona. A lógica do braço é a mesma em 4, 5 ou 6 cordas.</p></details>
+    <details><summary>Por quanto tempo tenho acesso?</summary><p>Pra sempre. O acesso é vitalício: você paga uma vez e assiste quando quiser, quantas vezes quiser.</p></details>
     <details><summary>Dá pra assistir pelo celular?</summary><p>Dá. As aulas ficam na Hotmart e abrem no celular, no tablet ou no computador.</p></details>
     <details><summary>Até quando vale esse preço?</summary><p>Até domingo, 27/12, às 23h59. Depois, os três voltam a ser vendidos separados, pelo preço normal.</p></details>
   </div>
