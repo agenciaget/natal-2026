@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Obrigado pela compra | Diego Randi</title>
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#0C1713">
+<link rel="preload" as="font" type="font/woff2" href="../fonts/oswald.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="../fonts/inter.woff2" crossorigin>
+<style>
+@font-face{font-family:Oswald;font-weight:500 700;font-display:swap;src:url(../fonts/oswald.woff2) format("woff2")}
+@font-face{font-family:Inter;font-weight:400 800;font-display:swap;src:url(../fonts/inter.woff2) format("woff2")}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Inter,system-ui,sans-serif;font-size:21px;line-height:1.45;color:#F6F1E6;background:#0C1713;-webkit-font-smoothing:antialiased}
+main{position:relative;isolation:isolate;min-height:100vh;padding:76px 20px 56px;text-align:center;overflow:hidden}
+main::before{content:"";position:absolute;inset:0;z-index:-2;background:url(../images/combo/fundo.webp) 50% 25%/cover}
+main::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(12,23,19,.74),rgba(12,23,19,.92))}
+.varal{position:absolute;top:0;left:0;width:100%;height:60px}
+h1,h2{font-family:Oswald,Impact,sans-serif;font-weight:700;line-height:1.12;text-wrap:balance}
+h1{font-size:clamp(42px,7vw,68px)}
+h1 span{color:#F2C94C}
+.sub{font-size:23px;font-weight:500;max-width:30ch;margin:16px auto 34px;text-wrap:balance}
+.caixa{width:min(620px,100%);margin:0 auto;padding:34px 30px;border-radius:24px;background:#F7EFDF;color:#1D1813;text-align:left;box-shadow:0 30px 70px rgba(0,0,0,.45)}
+h2{font-size:34px;text-align:center;margin-bottom:24px}
+ol{list-style:none;display:grid;gap:22px;margin-bottom:30px}
+li{display:flex;gap:16px;align-items:flex-start}
+li i{flex:none;display:grid;place-items:center;width:46px;height:46px;border-radius:50%;background:#B3222B;color:#fff;font:700 24px/1 Oswald,sans-serif}
+li p{padding-top:7px;text-wrap:pretty}
+.cta{display:block;padding:21px 14px;border-radius:14px;font:700 24px/1.15 Oswald,sans-serif;text-transform:uppercase;letter-spacing:.02em;text-align:center;text-decoration:none;color:#1A1208;background:linear-gradient(180deg,#FFF1C1 0%,#F2C94C 45%,#C9971F 100%);box-shadow:0 5px 0 #8C6714}
+.cta:active{transform:translateY(4px);box-shadow:0 1px 0 #8C6714}
+.ajuda{margin-top:32px}
+.ajuda a{display:inline-block;padding:6px 0;color:#F7DC8A;font-weight:700}
+:focus-visible{outline:3px solid #F2C94C;outline-offset:3px}
+@media (max-width:600px){.caixa{padding:28px 20px}}
+</style>
+<script>
+if(/(^|\.)diegorandi\.com$/.test(location.hostname)){
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];var foi=0;t=function(){if(foi++)return;var x=b.createElement(e);x.async=!0;x.src=v;b.head.appendChild(x)};f.addEventListener('load',function(){setTimeout(t,300)});['touchstart','scroll','click','pagehide'].forEach(function(k){f.addEventListener(k,t,{once:true,passive:true})})}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init','247588052918756');fbq('track','PageView');
+}
+</script>
+</head>
+<body>
+<main>
+  <svg class="varal" aria-hidden="true"></svg>
+  <h1>Obrigado <span>pela compra!</span></h1>
+  <p class="sub">Que bom ter você aqui. Agora falta só acessar as suas aulas.</p>
+  <div class="caixa">
+    <h2>Como acessar</h2>
+    <ol>
+      <li><i>1</i><p><strong>Abra o e-mail que você usou na compra.</strong> O acesso chega pela Hotmart.</p></li>
+      <li><i>2</i><p><strong>Não achou?</strong> Olhe no spam e na aba Promoções.</p></li>
+      <li><i>3</i><p><strong>Pagou por boleto?</strong> O acesso chega depois que o pagamento é confirmado.</p></li>
+    </ol>
+    <a class="cta" href="https://consumer.hotmart.com/" target="_blank" rel="noopener">Acessar minhas compras</a>
+  </div>
+  <p class="ajuda">Precisa de ajuda com o acesso?<br><a href="https://api.whatsapp.com/send?phone=5531995453763&text=Ol%C3%A1!%20Comprei%20o%20Combo%20de%20Natal%20e%20preciso%20de%20ajuda%20com%20o%20acesso." target="_blank" rel="noopener">Chamar o suporte no WhatsApp</a></p>
+</main>
+<script>
+requestAnimationFrame(function(){setTimeout(function(){
+  var $=function(s){return document.querySelector(s)};
+  // varal de luzes do topo
+  var vr=$('.varal'), larg=0;
+  function varal(){
+    var W=larg,n=Math.max(2,Math.round(W/210)),L=W/n,cor=['#F2C94C','#E5372B','#7BC47F','#FFF1C1'],o='',k=0;
+    for(var i=0;i<n;i++){ var x=i*L; o+='<path d="M'+x+' 4Q'+(x+L/2)+' 50 '+(x+L)+' 4" fill="none" stroke="#3c4a3f" stroke-width="2"/>';
+      for(var j=1;j<5;j++){ var t=j/5,X=x+L*t,Y=2*t*(1-t)*50+4*(1-2*t*(1-t)),c=cor[k++%4]; o+='<circle cx="'+X+'" cy="'+(Y+7)+'" r="11" fill="'+c+'" opacity=".22"/><circle cx="'+X+'" cy="'+(Y+7)+'" r="5" fill="'+c+'"/>' } }
+    vr.innerHTML=o;
+  }
+  if(window.ResizeObserver) new ResizeObserver(function(e){ var w=Math.round(e[0].contentRect.width); if(w&&w!==larg){ larg=w; varal() } }).observe(vr); else { larg=vr.clientWidth; varal() }
+},0)});
+</script>
+</body>
+</html>
