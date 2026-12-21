@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Comunidade Diego Randi · condição de quem comprou o combo</title>
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#0C0A08">
+<link rel="preload" as="font" type="font/woff2" href="../fonts/oswald.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="../fonts/inter.woff2" crossorigin>
+<style>
+@font-face{font-family:Oswald;font-weight:500 700;font-display:swap;src:url(../fonts/oswald.woff2) format("woff2")}
+@font-face{font-family:Inter;font-weight:400 800;font-display:swap;src:url(../fonts/inter.woff2) format("woff2")}
+:root{--noite:#0C1713;--pinho:#12281F;--creme:#F7EFDF;--tinta:#1D1813;--texto:#F6F1E6;--suave:#CFC7B4;--ouro:#F2C94C;--ouro2:#F7DC8A;--verm:#B3222B;--verm2:#7E141C;--grad:linear-gradient(180deg,#FFF1C1 0%,#F2C94C 45%,#C9971F 100%)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Inter,system-ui,sans-serif;font-size:20px;line-height:1.5;color:var(--texto);background:var(--noite);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+h1,h2,h3{font-family:Oswald,Impact,sans-serif;font-weight:700;line-height:1.12;text-wrap:balance}
+h2{font-size:clamp(36px,6vw,58px)}
+p{text-wrap:pretty}
+.w{width:min(1120px,100% - 40px);margin-inline:auto}
+.ouro{color:var(--ouro)}
+svg.i{width:1.25em;height:1.25em;flex:none;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+:focus-visible{outline:3px solid var(--ouro);outline-offset:3px}
+[id]{scroll-margin-top:72px}
+
+/* botão */
+.cta{display:flex;align-items:center;justify-content:center;gap:12px;width:100%;max-width:480px;margin-inline:auto;padding:21px 22px;border-radius:14px;
+  font:700 24px/1.15 Oswald,sans-serif;text-transform:uppercase;letter-spacing:.03em;text-align:center;text-decoration:none;color:#1A1208;background:var(--grad);
+  box-shadow:0 5px 0 #8C6714,0 16px 34px rgba(0,0,0,.35);transition:transform .15s,box-shadow .15s}
+.cta:hover{transform:translateY(-2px);box-shadow:0 7px 0 #8C6714,0 20px 38px rgba(0,0,0,.4)}
+.cta:active{transform:translateY(4px);box-shadow:0 1px 0 #8C6714}
+
+/* barra do topo */
+.barra{position:sticky;top:0;z-index:40;background:var(--verm);color:#fff;font-weight:700;font-size:17px;line-height:1.2}
+.barra .w{display:flex;align-items:center;justify-content:center;gap:8px 16px;padding:11px 0}
+.barra b{font:700 20px/1 Oswald,sans-serif;font-variant-numeric:tabular-nums;background:rgba(0,0,0,.28);padding:7px 11px;border-radius:8px;white-space:nowrap}
+
+/* topo */
+.topo{position:relative;text-align:center;padding:56px 0 64px;isolation:isolate;overflow:hidden}
+.topo::before{content:"";position:absolute;inset:0;z-index:-2;background:url(../images/combo/fundo.webp) 50% 25%/cover}
+.topo::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(12,23,19,.72),rgba(12,23,19,.84) 45%,var(--noite) 96%)}
+.varal{position:absolute;top:0;left:0;width:100%;height:60px;z-index:0;pointer-events:none}
+.topo .logo{width:190px;margin:8px auto 24px}
+h1{font-size:clamp(42px,7.4vw,76px);max-width:21ch;margin-inline:auto}
+.topo .sub{font-size:clamp(20px,2.4vw,25px);font-weight:500;max-width:46ch;margin:20px auto 32px}
+.video{position:relative;width:100%;max-width:860px;margin:0 auto 34px;border-radius:18px;overflow:hidden;background:#07100d;border:3px solid var(--ouro);box-shadow:0 24px 60px rgba(0,0,0,.55)}
+
+/* oferta */
+.oferta{position:relative;background:radial-gradient(ellipse at 50% 18%,#A81F28,#5E0E14 75%);padding:88px 0 80px;overflow:hidden}
+.oferta h2{text-align:center;max-width:22ch;margin:0 auto 66px}
+.caixa{position:relative;width:min(640px,100%);margin:0 auto;background:var(--creme);color:var(--tinta);border-radius:24px;box-shadow:0 34px 80px rgba(0,0,0,.5);padding:78px 34px 34px}
+.laco{position:absolute;top:-34px;left:50%;width:170px;transform:translateX(-50%)}
+.caixa::before{content:"";position:absolute;top:0;left:50%;width:26px;height:56px;transform:translateX(-50%);background:var(--ouro)}
+.item{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:16px 0;border-bottom:2px dashed #DCCDB0;font-size:21px;line-height:1.25}
+.item strong{font-weight:800}
+.item s,.soma s{color:#8A5A50;white-space:nowrap;font-weight:600;text-decoration-thickness:2px;text-decoration-color:var(--verm)}
+.soma{display:flex;justify-content:space-between;padding:18px 0 0;font-size:21px;font-weight:700}
+.preco{text-align:center;padding:26px 0 24px}
+.preco .por{font-size:21px;font-weight:700}
+.preco .v{font:700 clamp(92px,23vw,132px)/1 Oswald,sans-serif;color:var(--verm);letter-spacing:-.02em;display:flex;justify-content:center;align-items:flex-start;gap:8px;margin-top:4px}
+.preco .v small{font-size:.32em;margin-top:.42em;letter-spacing:0}
+.preco .p{font-size:23px;font-weight:700}
+.preco .eco{display:inline-block;margin-top:16px;background:#14532D;color:#fff;font-weight:800;font-size:20px;border-radius:10px;padding:9px 18px}
+.caixa .cta{max-width:none;font-size:25px}
+.seg{list-style:none;display:grid;gap:12px;margin-top:26px;font-size:19px;font-weight:600}
+.seg li{display:flex;gap:12px;align-items:flex-start;line-height:1.35}
+.seg svg{color:#14532D;margin-top:1px}
+.garantia{width:min(880px,100%);margin:64px auto 0;text-align:center}
+.garantia>svg{width:150px;margin:0 auto 18px;display:block}
+.garantia h3{font-size:clamp(34px,4.6vw,48px)}
+.passos{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:34px;margin-top:30px}
+.passos li{position:relative;font-weight:700;font-size:22px;line-height:1.25;text-wrap:balance}
+.passos i{display:grid;place-items:center;width:68px;height:68px;margin:0 auto 14px;border-radius:50%;background:var(--creme);color:var(--verm);font-size:28px}
+.passos li+li::before{content:"";position:absolute;top:27px;left:-31px;width:28px;height:15px;background:var(--ouro);clip-path:polygon(0 38%,58% 38%,58% 0,100% 50%,58% 100%,58% 62%,0 62%)}
+
+/* dúvidas */
+.duvidas{padding:84px 0}
+.duvidas .w{max-width:820px}
+.duvidas h2{margin-bottom:26px}
+details{border-bottom:1px solid rgba(247,220,138,.28)}
+summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:20px;padding:22px 0;font-weight:700;font-size:22px;line-height:1.3}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font:500 34px/.9 Oswald,sans-serif;color:var(--ouro)}
+details[open] summary::after{content:"–"}
+details p{padding:0 40px 24px 0;font-size:20px;color:var(--suave)}
+details a{color:var(--ouro2);font-weight:700}
+
+/* fim */
+.final{position:relative;isolation:isolate;text-align:center;padding:120px 0 110px;overflow:hidden}
+.final::before{content:"";position:absolute;inset:0;z-index:-2;background:url(../images/combo/fundo.webp) 50% 60%/cover}
+.final::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,var(--noite),rgba(12,23,19,.72) 40%,rgba(12,23,19,.9))}
+.final h2{font-size:clamp(40px,6.6vw,68px);max-width:17ch;margin-inline:auto}
+.final p{font-size:22px;max-width:32ch;margin:20px auto 30px}
+footer{padding:34px 0 120px;text-align:center;font-size:16px;color:#A9A290;background:#08100D}
+footer p+p{margin-top:10px}
+@media (max-width:860px){
+  .passos{grid-template-columns:1fr;gap:30px;width:max-content;max-width:100%;margin-inline:auto;text-align:left}
+  .passos li{display:flex;align-items:center;gap:18px}
+  .passos i{margin:0;width:58px;height:58px;flex:none;font-size:25px}
+  .passos li+li::before{top:-23px;left:15px;transform:rotate(90deg)}
+  .caixa{padding:74px 20px 26px}
+  .cta,.caixa .cta{font-size:22px;letter-spacing:.01em;padding-inline:14px}
+}
+
+/* ===== Natal do combo + preto e amarelo da Comunidade ===== */
+:root{--preto:#0C0A08;--card:#1B1915;--y:#FEFF09;--verde:#00E04B}
+.y{color:var(--y)}
+section{padding:84px 0}
+.meio{text-align:center;margin-inline:auto}
+.cta.verde{background:linear-gradient(180deg,#5CFF8E,#00D447);color:#04210D;box-shadow:0 5px 0 #06702B,0 16px 34px rgba(0,0,0,.35)}
+.barra .w{font-size:18px;flex-wrap:wrap;text-align:center}
+.barra span{display:flex;align-items:center;gap:8px}
+.barra strong{background:rgba(0,0,0,.28);border-radius:8px;padding:5px 11px}
+.topo{padding:64px 0 76px;text-align:left}
+.topo::before{background-image:url(../images/comunidade/hero-desk.webp);background-position:50% 50%}
+.topo::after{background:linear-gradient(180deg,rgba(12,10,8,.74),rgba(12,10,8,.86) 60%,var(--preto) 98%)}
+.topo .w{display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:center}
+.topo .logo{width:230px;margin:0 0 26px}
+.topo h1{font-size:clamp(42px,5.7vw,70px);margin:0}
+.topo .sub{margin:22px 0 0;max-width:32ch}
+.foto{border:3px solid var(--y);border-radius:20px;overflow:hidden;box-shadow:0 0 60px rgba(254,255,9,.16)}
+.foto img{width:100%;aspect-ratio:4/4.6;object-fit:cover;object-position:50% 20%}
+.creme{background:var(--creme);color:var(--tinta)}
+
+.ponte{text-align:center}
+.ponte h2{max-width:20ch;margin-inline:auto}
+.ponte .t{font-size:23px;font-weight:500;max-width:36ch;margin:18px auto 0}
+.dist{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);position:relative;margin-top:52px}
+.dist::before{content:"";position:absolute;left:12.5%;right:12.5%;top:39px;height:6px;border-radius:3px;background:linear-gradient(90deg,#D9C79F,#C9971F 45%,#7E141C)}
+.dist li{position:relative;padding:0 10px;font-weight:700;font-size:21px;line-height:1.3;text-wrap:balance}
+.dist i{display:grid;place-items:center;width:84px;height:84px;margin:0 auto 16px;border-radius:50%;background:#fff;border:4px solid #C9971F;font-size:32px;color:var(--tinta)}
+.dist li:nth-child(n+2) i{background:var(--preto);border-color:var(--preto);color:var(--y)}
+.dist small{display:block;font-size:18px;font-weight:600;color:#6B5A3E;margin-top:4px}
+
+.perto{background:var(--preto)}
+.perto h2{max-width:17ch;margin-bottom:46px}
+.jeitos{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-bottom:56px}
+.jeito{background:var(--card);border:1px solid rgba(254,255,9,.28);border-radius:20px;overflow:hidden}
+.quadro{height:236px;background:var(--y);display:grid;place-items:center;overflow:hidden}
+.quadro img{width:100%;height:100%;object-fit:cover}
+.jeito h3{font-size:29px;padding:24px 22px 0}
+.jeito p{padding:10px 22px 26px;font-size:20px}
+.msg{width:78%;display:grid;gap:10px}
+.msg div{border-radius:14px;padding:12px 14px;display:flex;align-items:center;gap:12px;font-weight:700;font-size:18px;color:#fff;background:#17130d;line-height:1.25}
+.msg div+div{background:#0B5B41;justify-self:end}
+.msg i{flex:none;width:42px;height:42px;border-radius:50%;display:grid;place-items:center;background:var(--y);color:#111}
+.onda{flex:1;height:22px;min-width:70px;background:repeating-linear-gradient(90deg,#fff 0 3px,transparent 3px 8px);clip-path:polygon(0 40%,10% 20%,20% 45%,30% 0,40% 35%,50% 10%,60% 40%,70% 5%,80% 38%,90% 22%,100% 45%,100% 55%,90% 78%,80% 62%,70% 95%,60% 60%,50% 90%,40% 65%,30% 100%,20% 55%,10% 80%,0 60%)}
+
+.soma2{background:linear-gradient(180deg,var(--preto),#0B2417 22%,#0B2417 78%,var(--preto))}
+.soma2 h2{max-width:18ch;margin-bottom:46px}
+.lados{display:grid;grid-template-columns:1fr 64px 1.12fr;align-items:center;max-width:1000px;margin-inline:auto}
+.lado{border-radius:22px;padding:32px 28px}
+.lado h3{font-size:34px;margin-bottom:18px}
+.lado ul,.seg{list-style:none;display:grid;gap:15px;font-size:21px;font-weight:600;line-height:1.35}
+.lado li{display:flex;gap:12px}
+.lado.a{background:var(--creme);color:var(--tinta)}.lado.a svg{color:#14532D}
+.lado.b{background:var(--y);color:#14130a;box-shadow:0 0 70px rgba(254,255,9,.2)}
+.mais{z-index:1;width:84px;height:84px;margin:0 -10px;border-radius:50%;display:grid;place-items:center;background:var(--verm);color:#fff;font:700 58px/1 Oswald,sans-serif;border:5px solid #0B2417}
+.soma2 .fecho{font-size:24px;font-weight:600;max-width:34ch;margin:42px auto 0;text-align:center}
+
+.cursos{background:var(--preto)}
+.cursos h2{max-width:17ch}
+.cursos .t{font-size:22px;margin:16px auto 44px;max-width:34ch}
+.lista{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.lista li{display:flex;align-items:center;gap:20px;background:var(--card);border:1px solid rgba(255,255,255,.1);border-radius:18px;overflow:hidden;padding-right:18px}
+.lista img{flex:none;width:128px;height:132px;object-fit:cover}
+.lista h3{font-size:27px;color:var(--y)}
+.lista p{font-size:20px;line-height:1.35;margin-top:6px}
+
+.prova h2{text-align:center;max-width:18ch;margin:0 auto 40px}
+.prints{display:grid;gap:22px;grid-template-columns:repeat(3,1fr);align-items:start}
+.prints img{width:100%;border-radius:14px;box-shadow:0 10px 26px rgba(60,40,10,.22)}
+
+.obj{background:radial-gradient(ellipse at 50% 0,#3A1114,#1A0A0B 70%)}
+.obj h2{max-width:18ch;margin-bottom:44px}
+.obj ul{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.obj li{background:rgba(255,255,255,.07);border-radius:18px;padding:26px 24px}
+.obj h3{font-size:27px;color:var(--ouro2);line-height:1.2}
+.obj p{font-size:20px;margin-top:12px}
+
+.preco .de{font-size:22px;font-weight:700;margin-bottom:18px}
+.preco .de s{color:#8A5A50;text-decoration-color:var(--verm)}
+#hotmart-sales-funnel{min-height:300px}
+.garantia .lead{font-size:22px;max-width:36ch;margin:16px auto 0}
+.final{background:var(--preto)}
+.final::before{background-image:url(../images/comunidade/hero-desk.webp)}
+.final::after{background:linear-gradient(180deg,var(--noite),rgba(12,10,8,.82) 40%,rgba(12,10,8,.94))}
+.final .cta{margin-top:34px}
+footer{padding-bottom:40px;background:var(--preto)}
+
+@media (max-width:860px){
+  section,.oferta{padding:68px 0}
+  .barra .w{gap:6px 12px;font-size:17px}
+  .topo{padding:44px 0 56px;text-align:center}
+  .topo::before,.final::before{background-image:url(../images/comunidade/hero-mob.webp)}
+  .topo .w{grid-template-columns:1fr;gap:34px}
+  .topo .logo{width:190px;margin:0 auto 22px}
+  .topo h1,.topo .sub{margin-inline:auto}
+  .foto img{aspect-ratio:1/1;object-position:50% 12%}
+  .dist{grid-template-columns:1fr;gap:26px;width:max-content;max-width:100%;margin:40px auto 0;text-align:left}
+  .dist::before{left:33px;right:auto;top:30px;bottom:40px;width:6px;height:auto;background:linear-gradient(180deg,#D9C79F,#C9971F 45%,#7E141C)}
+  .dist li{display:grid;grid-template-columns:72px 1fr;gap:0 18px;align-items:center;padding:0;font-size:22px}
+  .dist i{width:72px;height:72px;margin:0;font-size:28px}
+  .jeitos,.lista,.obj ul{grid-template-columns:1fr}
+  .lados{grid-template-columns:1fr;justify-items:center}
+  .lado{width:100%;padding:30px 22px 34px}
+  .mais{margin:-18px 0}
+  #hotmart-sales-funnel{margin-inline:-20px}
+  .lista{gap:14px}.lista li{gap:16px;padding-right:14px}
+  .lista img{width:100px;height:136px}
+  .lista h3{font-size:25px}
+  .prints{grid-template-columns:repeat(3,84%);overflow-x:auto;scroll-snap-type:x mandatory;margin-inline:-20px;padding:0 20px 14px;gap:16px}
+  .prints img{scroll-snap-align:center}
+  .final{padding:90px 0}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+<!-- Meta Pixel -->
+<script>
+if(/(^|\.)diegorandi\.com$/.test(location.hostname)){
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];var foi=0;t=function(){if(foi++)return;var x=b.createElement(e);x.async=!0;x.src=v;b.head.appendChild(x)};f.addEventListener('load',function(){setTimeout(t,300)});['touchstart','scroll','click','pagehide'].forEach(function(k){f.addEventListener(k,t,{once:true,passive:true})})}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init','247588052918756');fbq('track','PageView');
+fbq('track','ViewContent',{content_name:'Upsell Comunidade - Combo de Natal 2026',value:427,currency:'BRL'});
+}
+</script>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="ok" viewBox="0 0 24 24"><path d="M5 12.5 10 17.5 19.5 7"/></symbol>
+  <symbol id="xis" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+  <symbol id="cad" viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></symbol>
+  <symbol id="cartao" viewBox="0 0 24 24"><rect x="2.5" y="5" width="19" height="14" rx="2"/><path d="M2.5 10h19M6 15h4"/></symbol>
+  <symbol id="i-groove" viewBox="0 0 24 24"><path d="M3 10v4M7.5 6v12M12 9v6M16.5 4v16M21 10v4"/></symbol>
+  <symbol id="i-braco" viewBox="0 0 24 24"><rect x="1.5" y="6" width="21" height="12" rx="1.5"/><path d="M8.2 6v12M15.8 6v12"/><circle cx="12" cy="12" r="1.2" fill="currentColor"/></symbol>
+  <symbol id="i-slap" viewBox="0 0 24 24"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><path d="M7 4.5v15l12-7.5z" fill="currentColor"/></symbol>
+  <symbol id="i-volta" viewBox="0 0 24 24"><path d="M9 14 4 9l5-5"/><path d="M4 9h10a6 6 0 0 1 0 12h-3"/></symbol>
+  <symbol id="i-grana" viewBox="0 0 24 24"><rect x="2" y="6" width="20" height="12" rx="2"/><circle cx="12" cy="12" r="2.6"/><path d="M6 12h.01M18 12h.01"/></symbol>
+  <symbol id="desce" viewBox="0 0 24 24"><path d="M12 4v15M6 13l6 6 6-6"/></symbol>
+  <symbol id="chat" viewBox="0 0 24 24"><path d="M4 5h16v11H10l-5 4v-4H4z"/></symbol>
+  <symbol id="grupo" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.4"/><path d="M2.5 20c0-4 3-6 6.500-6s6.500 2 6.500 6M16 5a3.400 3.400 0 0 1 0 6.500M18 14.500c2.300.8 3.500 2.700 3.500 5.500"/></symbol>
+  <symbol id="video" viewBox="0 0 24 24"><rect x="2" y="6" width="13" height="12" rx="2"/><path d="m15 11 7-4v10l-7-4"/></symbol>
+  <symbol id="vivo" viewBox="0 0 24 24"><circle cx="12" cy="12" r="2.500" fill="currentColor"/><path d="M7.500 7.500a6.400 6.400 0 0 0 0 9M16.500 7.500a6.400 6.400 0 0 1 0 9M4.500 4.500a10.600 10.600 0 0 0 0 15M19.500 4.500a10.600 10.600 0 0 1 0 15"/></symbol>
+</svg>
+
+<div class="barra"><div class="w"><span><svg class="i"><use href="#ok"/></svg>Seu combo está garantido</span><strong>Não feche esta página ainda</strong></div></div>
+
+<header class="topo">
+  <svg class="varal" aria-hidden="true"></svg>
+  <div class="w">
+    <div>
+      <img class="logo" src="../images/comunidade/logo-cdr.webp" alt="Comunidade Diego Randi">
+      <h1>O combo já é&nbsp;seu.<br>Quer o Diego <span class="y">acompanhando a sua evolução?</span></h1>
+      <p class="sub">Entre na Comunidade por um valor que só aparece nesta página.</p>
+    </div>
+    <div class="foto"><img src="../images/comunidade/diego-cor.webp" alt="Diego Randi sorrindo com o baixo na mão" fetchpriority="high"></div>
+  </div>
+</header>
+
+<section class="ponte creme">
+  <div class="w">
+    <h2>Você começou pelo lugar certo</h2>
+    <p class="t">Groove, braço e slap mudam o seu jeito de tocar. E você já tem suporte nos comentários das aulas.</p>
+    <p class="t"><strong>Na Comunidade, o Diego chega ainda mais perto.</strong></p>
+    <ol class="dist">
+      <li><i><svg class="i"><use href="#chat"/></svg></i><div>Dúvida nos comentários<small>Já vem no combo</small></div></li>
+      <li><i><svg class="i"><use href="#grupo"/></svg></i><div>Conversa no grupo VIP<small>Na Comunidade</small></div></li>
+      <li><i><svg class="i"><use href="#video"/></svg></i><div>Ele vê você tocando<small>Na Comunidade</small></div></li>
+      <li><i><svg class="i"><use href="#vivo"/></svg></i><div>Ao vivo com ele, todo mês<small>Na Comunidade</small></div></li>
+    </ol>
+  </div>
+</section>
+
+<section class="perto">
+  <div class="w">
+    <h2 class="meio">Grave, mande e receba a <span class="y">resposta do Diego</span></h2>
+    <div class="jeitos">
+      <div class="jeito"><div class="quadro"><div class="msg" aria-hidden="true"><div><i><svg class="i"><use href="#i-play"/></svg></i>Seu vídeo tocando</div><div>Diego<span class="onda"></span></div></div></div><h3>Mande seu vídeo</h3><p>O Diego assiste e mostra o que ajustar.</p></div>
+      <div class="jeito"><div class="quadro"><img loading="lazy" src="../images/comunidade/bonus-2.webp" alt="Conversa no grupo VIP da Comunidade"></div><h3>Pergunte no grupo VIP</h3><p>Travou num exercício? Manda a dúvida, e ele responde.</p></div>
+      <div class="jeito"><div class="quadro"><img loading="lazy" src="../images/comunidade/bonus-4.webp" alt="Alunos com o baixo na mão em uma mentoria ao vivo"></div><h3>Mentoria todo mês</h3><p>Ao vivo e em grupo, com o baixo na mão.</p></div>
+    </div>
+    <a class="cta verde" href="#oferta">Quero o Diego mais perto <svg class="i"><use href="#desce"/></svg></a>
+  </div>
+</section>
+
+<section class="soma2">
+  <div class="w">
+    <h2 class="meio">O que a Comunidade <span class="y">soma ao seu combo</span></h2>
+    <div class="lados">
+      <div class="lado a"><h3>Seu combo</h3><ul>
+        <li><svg class="i"><use href="#ok"/></svg><span>Groove, braço e slap</span></li>
+        <li><svg class="i"><use href="#ok"/></svg><span>Aulas pra ver no seu ritmo</span></li>
+        <li><svg class="i"><use href="#ok"/></svg><span>Suporte nos comentários das aulas</span></li>
+      </ul></div>
+      <div class="mais" aria-hidden="true">+</div>
+      <div class="lado b"><h3>Comunidade</h3><ul>
+        <li><svg class="i"><use href="#ok"/></svg><span>Mais 10 cursos, do zero ao avançado</span></li>
+        <li><svg class="i"><use href="#ok"/></svg><span>Cronograma com o que estudar em cada semana</span></li>
+        <li><svg class="i"><use href="#ok"/></svg><span>O Diego analisando a sua evolução</span></li>
+        <li><svg class="i"><use href="#ok"/></svg><span>Grupo VIP com ele e outros baixistas</span></li>
+        <li><svg class="i"><use href="#ok"/></svg><span>Mentoria ao vivo todo mês</span></li>
+      </ul></div>
+    </div>
+    <p class="fecho">O combo funciona sozinho. Com alguém corrigindo de perto, você evolui mais rápido.</p>
+  </div>
+</section>
+
+<section class="cursos">
+  <div class="w">
+    <h2 class="meio"><span class="y">10 cursos</span> que não estão no combo</h2>
+    <p class="t meio">As outras áreas do baixo, pra você abrir quando quiser.</p>
+    <ul class="lista">
+      <li><img loading="lazy" src="../images/comunidade/curso-01.webp" alt=""><div><h3>Iniciante do zero</h3><p>Postura, timbre e a mão no lugar certo.</p></div></li>
+      <li><img loading="lazy" src="../images/comunidade/curso-02.webp" alt=""><div><h3>Fundamentos</h3><p>Intervalos, tríades e pentatônicas em músicas de verdade.</p></div></li>
+      <li><img loading="lazy" src="../images/comunidade/curso-04.webp" alt=""><div><h3>Escala maior e improvisação</h3><p>Seus primeiros improvisos, sem ficar perdido.</p></div></li>
+      <li><img loading="lazy" src="../images/comunidade/curso-m.webp" alt=""><div><h3>Escalas menores</h3><p>Natural, harmônica e melódica pelo braço inteiro.</p></div></li>
+      <li><img loading="lazy" src="../images/comunidade/curso-05.webp" alt=""><div><h3>Tocando com expressão</h3><p>Slides, bends e vibratos que dão vida à nota.</p></div></li>
+      <li><img loading="lazy" src="../images/comunidade/curso-06.webp" alt=""><div><h3>Campo harmônico e modos gregos</h3><p>Quais notas combinam com cada acorde.</p></div></li>
+      <li><img loading="lazy" src="../images/comunidade/curso-07.webp" alt=""><div><h3>Harmonia funcional</h3><p>Você entende por que a música soa daquele jeito.</p></div></li>
+      <li><img loading="lazy" src="../images/comunidade/curso-09.webp" alt=""><div><h3>Percepção musical</h3><p>Tirar música de ouvido, sem depender de cifra.</p></div></li>
+      <li><img loading="lazy" src="../images/comunidade/curso-10.webp" alt=""><div><h3>Leitura e rítmica</h3><p>Partitura e ritmo, começando do zero.</p></div></li>
+      <li><img loading="lazy" src="../images/comunidade/curso-11.webp" alt=""><div><h3>Chord melody</h3><p>Harmonia e melodia juntas, só com o baixo.</p></div></li>
+    </ul>
+  </div>
+</section>
+
+<section class="prova creme">
+  <div class="w">
+    <h2>Quem está lá dentro conta</h2>
+    <div class="prints" tabindex="0" aria-label="Mensagens de alunos da Comunidade">
+      <img loading="lazy" src="../images/combo/dep-marquinho.webp" alt="Marquinho Moraes: Hoje tem essa luz no fim do túnel. Agora só depende de mim mesmo, pois tenho todo o suporte que preciso.">
+      <img loading="lazy" src="../images/combo/dep-karol.webp" alt="Karol Pio: Ele disponibiliza materiais, caminhos e formas de estudo, o que torna o aprendizado muito mais rápido e objetivo.">
+      <img loading="lazy" src="../images/comunidade/depo-roberto-carrijo.webp" alt="Roberto Carrijo: Foi um ótimo e de baixo custo investimento. Foram quatro meses de muito aprendizado.">
+    </div>
+  </div>
+</section>
+
+<section class="obj">
+  <div class="w">
+    <h2 class="meio">Talvez você esteja <span class="ouro">pensando assim</span></h2>
+    <ul>
+      <li><h3>“Acabei de comprar 3 cursos. Não é muita coisa?”</h3><p>O cronograma mostra o que é da sua fase. O resto espera a sua vez.</p></li>
+      <li><h3>“Quero terminar o combo primeiro.”</h3><p>Pode. São 12 meses de acesso, e você já leva as dúvidas do combo pro Diego.</p></li>
+      <li><h3>“Tenho vergonha de mandar vídeo.”</h3><p>Ninguém é obrigado. Você pode só escrever a sua dúvida.</p></li>
+      <li><h3>“Não sei em que nível eu estou.”</h3><p>Conta no grupo como você toca hoje. O Diego te diz por onde começar.</p></li>
+      <li><h3>“Já toco faz tempo. Vai ter coisa pra mim?”</h3><p>Vai. Harmonia funcional, modos gregos e chord melody são pra quem já toca.</p></li>
+      <li><h3>“Já gastei com o combo hoje.”</h3><p>Dá pra parcelar em 12x. E você tem 7 dias pra conhecer por dentro.</p></li>
+    </ul>
+  </div>
+</section>
+
+<section class="oferta" id="oferta">
+  <div class="w">
+    <h2>Entre na Comunidade com o <span class="ouro">valor de quem comprou o combo</span></h2>
+    <div class="caixa">
+      <svg class="laco" viewBox="0 0 170 92" aria-hidden="true"><path d="M85 44C62 8 22-4 10 14s12 46 75 34z" fill="#F2C94C"/><path d="M85 44c23-36 63-48 75-30s-12 46-75 34z" fill="#E0B02F"/><path d="M80 48 50 90l20-5 6 7 12-40zM90 48l30 42-20-5-6 7-12-40z" fill="#C9971F"/><path d="M85 44C66 26 38 14 26 20s12 24 59 26zM85 44c19-18 47-30 59-24s-12 24-59 26z" fill="#A87A12" opacity=".55"/><rect x="70" y="32" width="30" height="28" rx="9" fill="#FFE79A"/></svg>
+      <div class="item"><strong>10 cursos que você ainda não tem</strong><s>R$ 1.584</s></div>
+      <div class="item"><strong>Mentorias ao vivo todo mês</strong><s>R$ 697</s></div>
+      <div class="item"><strong>Grupo VIP com o Diego</strong><s>R$ 297</s></div>
+      <div class="item"><strong>PDFs, músicas e backing tracks</strong><s>R$ 197</s></div>
+      <div class="item"><strong>Gravações das lives</strong><s>R$ 197</s></div>
+      <div class="soma"><span>Comprando separado</span><s>R$ 2.972</s></div>
+      <div class="preco">
+        <div class="de">Preço normal da Comunidade: <s>R$ 647</s></div>
+        <div class="por">Só nesta página:</div>
+        <div class="v"><small>R$</small>427</div>
+        <div class="p">à vista ou 12x de R$ 43,65</div>
+        <div class="eco">R$ 220 a menos</div>
+      </div>
+      <!-- HOTMART - Sales Funnel Widget -->
+      <div id="hotmart-sales-funnel"></div>
+      <script src="https://checkout.hotmart.com/lib/hotmart-checkout-elements.js"></script>
+      <script>
+      checkoutElements.init('salesFunnel').mount('#hotmart-sales-funnel')
+      </script>
+      <!-- HOTMART - Sales Funnel Widget -->
+      <ul class="seg">
+        <li><svg class="i"><use href="#cad"/></svg>Compra segura pela Hotmart</li>
+        <li><svg class="i"><use href="#ok"/></svg>1 ano de acesso, com renovação anual</li>
+      </ul>
+    </div>
+    <div class="garantia">
+      <svg viewBox="0 0 180 180" aria-hidden="true"><circle cx="90" cy="90" r="84" fill="#F2C94C"/><circle cx="90" cy="90" r="84" fill="none" stroke="#FFF1C1" stroke-width="5" stroke-dasharray="3 9"/><circle cx="90" cy="90" r="66" fill="#7E141C"/><text x="90" y="104" text-anchor="middle" font-family="Oswald" font-weight="700" font-size="76" fill="#FFF1C1">7</text><text x="90" y="132" text-anchor="middle" font-family="Oswald" font-weight="700" font-size="24" letter-spacing="3" fill="#fff">DIAS</text></svg>
+      <div>
+        <h3>7 dias pra conhecer <span class="ouro">por dentro</span></h3>
+        <p class="lead">Não gostou? Você recebe 100% de volta. <strong>E o seu combo continua com você.</strong></p>
+        <ol class="passos">
+          <li><i><svg class="i"><use href="#i-play"/></svg></i>Entra e assiste</li>
+          <li><i><svg class="i"><use href="#chat"/></svg></i>Manda a sua primeira dúvida</li>
+          <li><i><svg class="i"><use href="#ok"/></svg></i>Decide se quer ficar</li>
+        </ol>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="duvidas">
+  <div class="w">
+    <h2>Ficou alguma dúvida?</h2>
+    <details open><summary>Preciso da Comunidade pra usar o combo?</summary><p>Não. O combo é completo no que ele ensina, com espaço pra dúvidas nas aulas. Ele é seu, qualquer que seja a sua escolha aqui.</p></details>
+    <details><summary>O Bóra Groovar e o SLAP também estão na Comunidade?</summary><p>Estão. Por isso, aqui a gente só conta os outros 10 cursos. O que você soma é o acompanhamento de perto e as novas áreas do baixo.</p></details>
+    <details><summary>Como o Diego me acompanha?</summary><p>No grupo VIP, você manda dúvidas e vídeos tocando, e ele responde. Todo mês tem também uma mentoria ao vivo, em grupo.</p></details>
+    <details><summary>Como recebo o acesso?</summary><p>Assim que a compra é aprovada, o acesso chega no seu e-mail, pela Hotmart. Funciona no celular, no tablet e no computador.</p></details>
+    <details><summary>Como funciona o pagamento?</summary><p>É uma assinatura anual pela Hotmart. Ela renova sozinha depois de 1 ano, e você pode cancelar quando quiser.</p></details>
+  </div>
+</section>
+
+<section class="final">
+  <div class="w">
+    <h2>Esta página só aparece <span class="y">uma vez</span></h2>
+    <p>Os R$ 427 são de quem acabou de comprar o combo. Saindo daqui, essa condição não volta.</p>
+    <a class="cta verde" href="#oferta">Quero entrar por R$ 427</a>
+  </div>
+</section>
+
+<footer><div class="w">
+  <p>Seu resultado depende da sua prática e dedicação.</p>
+  <p>© 2026 Diego Randi. Todos os direitos reservados. Este site não faz parte do Facebook nem da Meta e não é endossado por eles.</p>
+</div></footer>
+
+<script>
+requestAnimationFrame(function(){setTimeout(function(){
+  var $=function(s){return document.querySelector(s)};
+  // varal de luzes do topo
+  var vr=$('.varal'), larg=0;
+  function varal(){
+    var W=larg,n=Math.max(2,Math.round(W/210)),L=W/n,cor=['#F2C94C','#E5372B','#7BC47F','#FFF1C1'],o='',k=0;
+    for(var i=0;i<n;i++){ var x=i*L; o+='<path d="M'+x+' 4Q'+(x+L/2)+' 50 '+(x+L)+' 4" fill="none" stroke="#3c4a3f" stroke-width="2"/>';
+      for(var j=1;j<5;j++){ var t=j/5,X=x+L*t,Y=2*t*(1-t)*50+4*(1-2*t*(1-t)),c=cor[k++%4]; o+='<circle cx="'+X+'" cy="'+(Y+7)+'" r="11" fill="'+c+'" opacity=".22"/><circle cx="'+X+'" cy="'+(Y+7)+'" r="5" fill="'+c+'"/>' } }
+    vr.innerHTML=o;
+  }
+  if(window.ResizeObserver) new ResizeObserver(function(e){ var w=Math.round(e[0].contentRect.width); if(w&&w!==larg){ larg=w; varal() } }).observe(vr); else { larg=vr.clientWidth; varal() }
+},0)});
+</script>
+</body>
+</html>
