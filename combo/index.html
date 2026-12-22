@@ -183,6 +183,31 @@ h1{font-size:clamp(42px,7.4vw,76px);max-width:21ch;margin-inline:auto}
 .vitalicio li svg{display:block;width:40px;height:40px;color:var(--verm);margin-bottom:12px}
 .vitalicio li strong{display:block;font:700 26px/1.15 Oswald,sans-serif;margin-bottom:6px}
 
+/* dor: virada */
+.dor .virou{grid-column:1/-1;border-top:1px solid rgba(255,255,255,.12);margin-top:30px;padding-top:60px;text-align:center}
+.virou h2{font-size:clamp(38px,5.6vw,62px);max-width:19ch;margin-inline:auto}
+.virou .faltas{grid-template-columns:repeat(3,1fr);gap:18px;max-width:1040px;margin:20px auto 0;text-align:left}
+.faltas span small{display:block;margin-top:5px;font:600 17px/1.2 Inter,sans-serif;color:var(--c)}
+
+/* cursos em cartões */
+.cursos{background:var(--noite);padding:84px 0}
+.cursos h2{text-align:center;margin-bottom:40px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;align-items:start}
+.card{background:#14231C;border:1px solid rgba(255,255,255,.08);border-top:6px solid var(--c);border-radius:20px;padding:28px 24px 30px}
+.card .marca{height:66px;width:auto;max-width:100%;object-fit:contain;object-position:0 50%;margin-bottom:18px}
+.card h3{font-size:clamp(29px,3vw,35px)}
+.card p{margin-top:10px;font-size:20px;color:var(--suave)}
+.card ul{list-style:none;margin-top:18px;display:grid;gap:10px;font-size:19.5px;line-height:1.35}
+.card li{display:flex;gap:10px}
+.card li svg{color:var(--c);margin-top:1px}
+
+/* Diego, curto */
+.diego{padding:64px 0}
+.diego .w{grid-template-columns:240px 1fr;gap:44px;max-width:920px}
+.diego>.w>img{width:100%;aspect-ratio:1;object-fit:cover;object-position:50% 15%;border-radius:50%;border:5px solid var(--ouro);box-shadow:0 18px 40px rgba(0,0,0,.45)}
+.diego h2{font-size:clamp(32px,4.4vw,46px)}
+#preco{scroll-margin-top:84px}
+
 /* oferta */
 .oferta{position:relative;background:radial-gradient(ellipse at 50% 18%,#A81F28,#5E0E14 75%);padding:88px 0 80px;overflow:hidden}
 .oferta h2{text-align:center;max-width:22ch;margin:0 auto 66px}
@@ -276,6 +301,13 @@ footer p+p{margin-top:10px}
   .luzes li::after{top:0;bottom:0;left:16px!important;right:auto!important;width:3px;height:auto}
   .luzes li:first-child::after{top:50%}.luzes li:last-child::after{bottom:50%}
   .dupla{grid-template-columns:1fr}
+  .virou{padding-top:48px!important}
+  .virou .faltas{grid-template-columns:1fr;width:max-content;max-width:100%}
+  .cards{grid-template-columns:1fr}
+  .cursos{padding:64px 0}
+  .diego{padding:56px 0}
+  .diego .w{text-align:center;gap:24px}
+  .diego>.w>img{width:190px;margin:0 auto}
   .vitalicio{padding:68px 0}
   .vitalicio ul{grid-template-columns:1fr}
   .passos{grid-template-columns:1fr;gap:30px;width:max-content;max-width:100%;margin-inline:auto;text-align:left}
@@ -295,8 +327,8 @@ footer p+p{margin-top:10px}
 
 /* abaixo do topo: o navegador só monta a seção perto de ela aparecer (alturas medidas) */
 body>section{content-visibility:auto;contain-intrinsic-size:auto var(--h)}
-.prova{--h:751px}.dor{--h:780px}.virada{--h:742px}.abre{--h:456px}#curso-groove{--h:665px}#curso-braco{--h:579px}#curso-slap{--h:659px}.vitalicio{--h:640px}.desejo{--h:606px}#oferta{--h:1700px}.renato{--h:1086px}.diego{--h:677px}.duvidas{--h:691px}.final{--h:772px}
-@media (max-width:860px){.prova{--h:637px}.dor{--h:1116px}.virada{--h:758px}.abre{--h:375px}#curso-groove{--h:1205px}#curso-braco{--h:1114px}#curso-slap{--h:1003px}.vitalicio{--h:900px}.desejo{--h:536px}#oferta{--h:1742px}.renato{--h:1269px}.diego{--h:858px}.duvidas{--h:774px}.final{--h:675px}}
+.prova{--h:751px}.dor{--h:780px}.cursos{--h:900px}.vitalicio{--h:640px}#oferta{--h:1700px}.renato{--h:1086px}.diego{--h:677px}.duvidas{--h:691px}.final{--h:772px}
+@media (max-width:860px){.prova{--h:637px}.dor{--h:1116px}.cursos{--h:900px}.vitalicio{--h:900px}#oferta{--h:1742px}.renato{--h:1269px}.diego{--h:858px}.duvidas{--h:774px}.final{--h:675px}}
 </style>
 <!-- Meta Pixel -->
 <script>
@@ -305,6 +337,13 @@ if(/(^|\.)diegorandi\.com$/.test(location.hostname)){
 fbq('init','247588052918756');fbq('init','1131785758629630');fbq('track','PageView');
 fbq('track','ViewContent',{content_name:'Combo de Natal 2026',value:197,currency:'BRL'});
 }
+</script>
+<script type="text/javascript">
+    (function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "zx5pwgx8gz");
 </script>
 </head>
 <body>
@@ -334,7 +373,7 @@ fbq('track','ViewContent',{content_name:'Combo de Natal 2026',value:197,currency
     <h1>Entre em 2027 criando <span class="ouro">suas próprias linhas</span> de baixo</h1>
     <p class="sub">Os 3 cursos do Diego Randi que destravam o groove, o braço e o slap, juntos no Combo de Natal.</p>
     <div class="video"><vturb-smartplayer id="vid-6b26075060e4b91d3c0c1500" style="display: block; margin: 0 auto; width: 100%; "><div class="vturb-player-placeholder" style="position: relative; width: 100%; padding: 56.25% 0 0; z-index: 0; background-color: black;"></div></vturb-smartplayer><script type="text/javascript">var s=document.createElement("script");s.src="https://scripts.converteai.net/9944376a-ad16-4896-9956-d022b999880d/players/6b26075060e4b91d3c0c1500/v4/player.js",s.async=!0,document.head.appendChild(s);</script></div>
-    <a class="cta aberto" href="#oferta">Quero ver o combo <svg class="i"><use href="#desce"/></svg></a>
+    <a class="cta aberto" href="#preco">Quero o Combo de Natal <svg class="i"><use href="#desce"/></svg></a>
   </div>
 </header>
 
@@ -366,89 +405,41 @@ fbq('track','ViewContent',{content_name:'Combo de Natal 2026',value:197,currency
       <div class="faixa"><strong>No samba</strong><div class="tab" data-rep></div></div>
     </div>
     <p class="fim">E lá se foi mais um ano com o baixo na mão, soando igual a como soava no começo.</p>
+    <div class="virou">
+      <h2>Talento você tem. O que te deram foi o caminho <span class="ouro">pela metade.</span></h2>
+      <p class="falta">Faltou te mostrarem:</p>
+      <ul class="faltas">
+        <li style="--c:var(--groove)"><i><svg class="i"><use href="#i-groove"/></svg></i><span>O que tocar entre as notas<small>Bóra Groovar</small></span></li>
+        <li style="--c:var(--braco)"><i><svg class="i"><use href="#i-braco"/></svg></i><span>Onde cada nota está<small>Destravando o Braço do Baixo</small></span></li>
+        <li style="--c:var(--slap)"><i><svg class="i"><use href="#i-slap"/></svg></i><span>A ordem pra um slap limpo<small>SLAP: do Básico ao Avançado</small></span></li>
+      </ul>
+    </div>
   </div>
 </section>
 
-<section class="virada">
-  <picture><source media="(max-width:860px)" srcset="../images/combo/virada-cel.webp"><img loading="lazy" src="../images/combo/virada.webp" alt="Diego Randi tocando baixo, em preto e branco"></picture>
-  <div class="w">
-    <h2>Talento você tem. O que te deram foi o caminho <span class="ouro">pela metade.</span></h2>
-    <p class="falta">Faltou te mostrarem:</p>
-    <ul class="faltas">
-      <li style="--c:var(--groove)"><i><svg class="i"><use href="#i-groove"/></svg></i>O que tocar entre as notas</li>
-      <li style="--c:var(--braco)"><i><svg class="i"><use href="#i-braco"/></svg></i>Onde cada nota está</li>
-      <li style="--c:var(--slap)"><i><svg class="i"><use href="#i-slap"/></svg></i>A ordem pra um slap limpo</li>
-    </ul>
-  </div>
-</section>
-
-<section class="abre">
+<section class="cursos" id="cursos">
   <div class="w">
     <h2>Um curso <span class="ouro">pra cada trava</span></h2>
-    <nav class="bolas" aria-label="Os três cursos">
-      <svg class="fio" viewBox="0 0 100 30" preserveAspectRatio="none" aria-hidden="true"><path d="M0 2Q50 40 100 2" fill="none" stroke="#C9971F" stroke-width="2.5" vector-effect="non-scaling-stroke"/></svg>
-      <a href="#curso-groove" style="--c:var(--groove);--e:#0C6B22"><i><svg class="i"><use href="#i-groove"/></svg></i>Groove</a>
-      <a href="#curso-braco" style="--c:var(--braco);--e:#06685A"><i><svg class="i"><use href="#i-braco"/></svg></i>Braço</a>
-      <a href="#curso-slap" style="--c:var(--slap);--e:#9A3D06"><i><svg class="i"><use href="#i-slap"/></svg></i>Slap</a>
-    </nav>
-  </div>
-</section>
-
-<section class="curso groove" id="curso-groove">
-  <div class="w">
-    <div class="texto">
-      <img class="marca" loading="lazy" src="../images/bora-groovar.webp" alt="Bóra Groovar">
-      <h3>Sua linha para de soar sempre igual</h3>
-      <p>Você pega um acorde e cria o seu groove em cima dele.</p>
-      <ul>
-        <li><svg class="i"><use href="#ok"/></svg>O que tocar entre uma nota e outra</li>
-        <li><svg class="i"><use href="#ok"/></svg>Notas de passagem e cromatismos</li>
-        <li><svg class="i"><use href="#ok"/></svg>Pausas e notas abafadas que dão balanço</li>
-        <li><svg class="i"><use href="#ok"/></svg>Como encaixar o baixo com a bateria</li>
-        <li><svg class="i"><use href="#ok"/></svg>Grooves de funk, soul, pop, reggae, blues, rock e samba</li>
-      </ul>
+    <div class="cards">
+      <article class="card" style="--c:var(--groove)">
+        <img class="marca" loading="lazy" src="../images/bora-groovar.webp" alt="Bóra Groovar">
+        <h3>Sua linha para de soar sempre igual</h3>
+        <p>Você pega um acorde e cria o seu groove em cima dele.</p>
+        <ul><li><svg class="i"><use href="#ok"/></svg>O que tocar entre uma nota e outra</li><li><svg class="i"><use href="#ok"/></svg>Notas de passagem e cromatismos</li><li><svg class="i"><use href="#ok"/></svg>Pausas e notas abafadas que dão balanço</li><li><svg class="i"><use href="#ok"/></svg>Como encaixar o baixo com a bateria</li><li><svg class="i"><use href="#ok"/></svg>Grooves de funk, soul, pop, reggae, blues, rock e samba</li></ul>
+      </article>
+      <article class="card" style="--c:var(--braco)">
+        <img class="marca" loading="lazy" src="../images/dbb.webp" alt="Destravando o Braço do Baixo">
+        <h3>Você acha qualquer nota, em qualquer casa</h3>
+        <p>O braço vira um mapa, e você sai das primeiras casas sem se perder.</p>
+        <ul><li><svg class="i"><use href="#ok"/></svg>As notas em cada corda</li><li><svg class="i"><use href="#ok"/></svg>O braço todo mapeado, nos 12 tons</li><li><svg class="i"><use href="#ok"/></svg>Escalas em qualquer posição</li><li><svg class="i"><use href="#ok"/></svg>Tudo aplicado em músicas</li></ul>
+      </article>
+      <article class="card" style="--c:var(--slap)">
+        <img class="marca" loading="lazy" src="../images/slap.webp" alt="SLAP: do Básico ao Avançado">
+        <h3>Um slap limpo, com aquele estalo</h3>
+        <p>Começa no ajuste do polegar e sobe uma técnica de cada vez.</p>
+        <ul><li><svg class="i"><use href="#ok"/></svg>Polegar</li><li><svg class="i"><use href="#ok"/></svg>Puxada da corda</li><li><svg class="i"><use href="#ok"/></svg>Notas abafadas</li><li><svg class="i"><use href="#ok"/></svg>Hammer-on e pull-off</li><li><svg class="i"><use href="#ok"/></svg>Double stops</li><li><svg class="i"><use href="#ok"/></svg>Slap com tapping</li><li><svg class="i"><use href="#ok"/></svg>Double thumb</li></ul>
+      </article>
     </div>
-    <div class="painel">
-      <h4>Um compasso em Sol, hoje</h4>
-      <div class="grade" data-g="hoje"></div>
-      <h4>O mesmo compasso, com groove</h4>
-      <div class="grade" data-g="groove"></div>
-      <div class="chaves"><span><i style="background:var(--groove)"></i>Nota do acorde</span><span><i style="background:var(--ouro)"></i>Passagem</span><span><i style="background:#fff"></i>Abafada</span></div>
-    </div>
-  </div>
-</section>
-
-<section class="curso braco" id="curso-braco">
-  <div class="w">
-    <div class="texto">
-      <img class="marca" style="height:72px" loading="lazy" src="../images/dbb.webp" alt="Destravando o Braço do Baixo">
-      <h3>Você acha qualquer nota, em qualquer casa</h3>
-      <p>O braço vira um mapa, e você sai das primeiras casas sem se perder.</p>
-      <ul>
-        <li><svg class="i"><use href="#ok"/></svg>As notas em cada corda</li>
-        <li><svg class="i"><use href="#ok"/></svg>O braço todo mapeado, nos 12 tons</li>
-        <li><svg class="i"><use href="#ok"/></svg>Escalas em qualquer posição</li>
-        <li><svg class="i"><use href="#ok"/></svg>Tudo aplicado em músicas</li>
-      </ul>
-    </div>
-    <div class="painel">
-      <h4>Toque numa nota e veja onde ela está</h4>
-      <div class="notas" id="notas"></div>
-      <div class="neck" id="neck" aria-hidden="true"></div>
-      <div class="casas" aria-hidden="true"><span></span><span></span><span></span><span>3</span><span></span><span>5</span><span></span><span>7</span><span></span><span>9</span><span></span><span></span><span>12</span></div>
-      <p class="conta" id="conta" aria-live="polite"></p>
-    </div>
-  </div>
-</section>
-
-<section class="curso slap" id="curso-slap">
-  <div class="w">
-    <img class="marca" loading="lazy" src="../images/slap.webp" alt="SLAP: do Básico ao Avançado">
-    <h3>Um slap limpo, com aquele estalo</h3>
-    <p>Começa no ajuste do polegar e sobe uma técnica de cada vez.</p>
-    <ol class="luzes" data-ver>
-      <li>Polegar</li><li>Puxada da corda</li><li>Notas abafadas</li><li>Hammer-on e pull-off</li><li>Double stops</li><li>Slap com tapping</li><li>Double thumb</li>
-    </ol>
   </div>
 </section>
 
@@ -465,11 +456,14 @@ fbq('track','ViewContent',{content_name:'Combo de Natal 2026',value:197,currency
   </div>
 </section>
 
-<section class="desejo">
+<section class="diego">
   <div class="w">
-    <h2>Mesmo baixo, mesmas mãos, outro jeito de tocar</h2>
-    <p>Imagina abrir uma música nova e criar a sua linha, passeando pelo braço, com um slap na hora certa.</p>
-    <a class="cta aberto" href="#oferta">Quero os 3 cursos <svg class="i"><use href="#desce"/></svg></a>
+    <img loading="lazy" src="../images/combo/diego2.webp" alt="Diego Randi sorrindo com o baixo na mão">
+    <div>
+      <h2>Quem vai te mostrar o caminho</h2>
+      <p>O Diego é baixista e professor há mais de 20 anos, formado pelo Conservatório de Tatuí e com passagens pela Souza Lima.</p>
+      <p>Mais de 6 mil alunos já aprenderam com ele, do primeiro groove ao slap avançado.</p>
+    </div>
   </div>
 </section>
 
@@ -482,7 +476,7 @@ fbq('track','ViewContent',{content_name:'Combo de Natal 2026',value:197,currency
       <div class="item"><strong>SLAP: do Básico ao Avançado</strong><s>R$ 147</s></div>
       <div class="item"><strong>Destravando o Braço do Baixo</strong><s>R$ 77</s></div>
       <div class="soma"><span>Comprando separado</span><s>R$ 621</s></div>
-      <div class="aberto">
+      <div class="aberto" id="preco">
         <div class="preco">
           <div class="por">Os três juntos por</div>
           <div class="v"><small>R$</small>197</div>
@@ -523,17 +517,6 @@ fbq('track','ViewContent',{content_name:'Combo de Natal 2026',value:197,currency
   </div>
 </section>
 
-<section class="diego">
-  <div class="w">
-    <figure><img loading="lazy" src="../images/combo/diego2.webp" alt="Diego Randi sorrindo com o baixo na mão"><figcaption>Diego Randi</figcaption></figure>
-    <div>
-      <h2>Quem vai te mostrar o caminho</h2>
-      <p>O Diego é baixista e professor há mais de 20 anos, formado pelo Conservatório de Tatuí e com passagens pela Souza Lima.</p>
-      <p>Mais de 6 mil alunos já aprenderam com ele, do primeiro groove ao slap avançado.</p>
-    </div>
-  </div>
-</section>
-
 <section class="duvidas">
   <div class="w">
     <h2>Ficou alguma dúvida?</h2>
@@ -552,7 +535,7 @@ fbq('track','ViewContent',{content_name:'Combo de Natal 2026',value:197,currency
     <div class="aberto">
       <p>O combo fica no ar até domingo, 27/12, às 23h59.</p>
       <div class="relogio" role="timer"><div><b data-t="d">00</b>dias</div><div><b data-t="h">00</b>horas</div><div><b data-t="m">00</b>min</div><div><b data-t="s">00</b>seg</div></div>
-      <a class="cta" href="#oferta">Quero o Combo de Natal</a>
+      <a class="cta" href="#preco">Quero o Combo de Natal</a>
     </div>
   </div>
 </section>
@@ -562,7 +545,7 @@ fbq('track','ViewContent',{content_name:'Combo de Natal 2026',value:197,currency
   <p>© 2026 Diego Randi. Todos os direitos reservados. Este site não faz parte do Facebook nem da Meta e não é endossado por eles.</p>
 </div></footer>
 
-<div class="fixo aberto" id="fixo"><a class="cta" href="#oferta">Ver o Combo de Natal</a></div>
+<div class="fixo aberto" id="fixo"><a class="cta" href="#preco">Quero o Combo de Natal</a></div>
 
 <script>
 // roda depois da primeira pintura, para o topo aparecer na hora
@@ -596,30 +579,6 @@ requestAnimationFrame(function(){setTimeout(function(){
 
   // a mesma linha em todos os estilos
   $$('[data-rep]').forEach(function(e){ e.innerHTML=Array(9).join('<i>3</i>') });
-
-  // compasso: [corda (0=Sol ... 3=Mi), tempo, casa, tipo]
-  var G={hoje:[0,1,2,3,4,5,6,7].map(function(t){return [3,t,3,'']}),
-    groove:[[3,0,3,'ac'],[3,2,'x','ab'],[1,3,5,'ac'],[2,4,5,'ac'],[3,5,'x','ab'],[2,6,1,'pa'],[2,7,2,'ac']]};
-  $$('[data-g]').forEach(function(g){
-    var c=Array(32).fill(''); G[g.dataset.g].forEach(function(n){ c[n[0]*8+n[1]]='<b class="'+n[3]+'" data-s="'+n[1]+'">'+n[2]+'</b>' });
-    if(g.dataset.g==='hoje') c=c.slice(24);
-    g.innerHTML=c.map(function(x){return '<span>'+x+'</span>'}).join('');
-  });
-  var passo=0, pulso=0, bs=$$('.grade b'), calmo=matchMedia('(prefers-reduced-motion:reduce)').matches;
-  function bate(){ passo=(passo+1)%8; bs.forEach(function(b){ b.classList.toggle('on',+b.dataset.s===passo) }) }
-  new IntersectionObserver(function(e){ clearInterval(pulso); if(e[0].isIntersecting&&!calmo) pulso=setInterval(bate,260) }).observe($('.groove .painel'));
-
-  // notas no braço (afinação padrão, 4 cordas, até a casa 12)
-  var N={'Dó':0,'Ré':2,'Mi':4,'Fá':5,'Sol':7,'Lá':9,'Si':11}, cordas=[7,2,9,4], nt=$('#notas'), neck=$('#neck');
-  function mostra(nome){
-    var h='',tot=0,ini=0;
-    cordas.forEach(function(a,c){ for(var f=0;f<=12;f++){ var ok=(a+f)%12===N[nome]; if(ok){tot++; if(f<=4) ini++} h+='<span style="--g:'+(1+c)+'px">'+(ok?'<b>'+nome+'</b>':'')+'</span>' } });
-    neck.innerHTML=h;
-    $('#conta').textContent='O '+nome+' aparece '+tot+' vezes até a casa 12. Nas primeiras casas, você só encontra '+ini+'.';
-    $$('button',nt).forEach(function(b){ b.setAttribute('aria-pressed',b.textContent===nome) });
-  }
-  Object.keys(N).forEach(function(n){ var b=document.createElement('button'); b.type='button'; b.textContent=n; b.onclick=function(){mostra(n)}; nt.appendChild(b) });
-  mostra('Sol');
 
   // entradas e barra fixa
   var io=new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('visto'); io.unobserve(e.target) } }) },{threshold:.3});
