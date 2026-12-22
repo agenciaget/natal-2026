@@ -1,0 +1,6 @@
+{
+  "redirects": [
+    { "source": "/", "destination": "/combo", "permanent": false },
+    { "source": "/index.html", "destination": "/combo", "permanent": false }
+  ]
+}
