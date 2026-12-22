@@ -4,6 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Combo de Natal do Baixista 2026 · Diego Randi</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-48.png" sizes="48x48" type="image/png">
+<link rel="apple-touch-icon" href="/favicon-180.png">
 <meta name="description" content="Bóra Groovar, Destravando o Braço do Baixo e SLAP: do Básico ao Avançado juntos, com mais de R$ 400 de desconto até 27/12.">
 <meta name="robots" content="noindex,nofollow">
 <meta name="theme-color" content="#0C1713">
@@ -54,7 +57,7 @@ svg.i{width:1.25em;height:1.25em;flex:none;fill:none;stroke:currentColor;stroke-
 
 /* barra do topo */
 .barra{position:sticky;top:0;z-index:40;background:var(--verm);color:#fff;font-weight:700;font-size:17px;line-height:1.2}
-.barra .w{display:flex;align-items:center;justify-content:center;gap:8px 16px;padding:11px 0}
+.barra .w{flex-wrap:wrap;display:flex;align-items:center;justify-content:center;gap:8px 16px;padding:11px 0}
 .barra b{font:700 20px/1 Oswald,sans-serif;font-variant-numeric:tabular-nums;background:rgba(0,0,0,.28);padding:7px 11px;border-radius:8px;white-space:nowrap}
 
 /* topo */
@@ -329,6 +332,7 @@ footer p+p{margin-top:10px}
   .virou{padding-top:48px!important}
   .virou .faltas{grid-template-columns:1fr;width:max-content;max-width:100%}
   .cards{grid-template-columns:1fr}
+  .barra .w{gap:4px 10px;padding:8px 0}.barra .acaba{flex-basis:100%;text-align:center;font-weight:600}.barra b{padding:5px 9px;font-size:19px}
   .suporte{flex-direction:column;gap:6px;font-size:19px}
   .cursos{padding:64px 0}
   .diego{padding:56px 0}
@@ -390,7 +394,7 @@ fbq('track','ViewContent',{content_name:'Combo de Natal 2026',value:197,currency
   <symbol id="desce" viewBox="0 0 24 24"><path d="M12 4v15M6 13l6 6 6-6"/></symbol>
 </svg>
 
-<div class="barra"><div class="w"><span class="aberto">Combo de Natal até 27/12</span><b class="aberto" data-mini>--</b><span class="encerrado" style="padding:0;font-size:18px">O Combo de Natal encerrou</span></div></div>
+<div class="barra"><div class="w"><span class="aberto">Desconto ativado hoje:</span><b class="aberto" data-hoje>--/12</b><span class="aberto acaba">Acaba essa semana.</span><span class="encerrado" style="padding:0;font-size:18px">O Combo de Natal encerrou</span></div></div>
 
 <header class="topo">
   <svg class="varal" aria-hidden="true"></svg>
@@ -607,10 +611,12 @@ requestAnimationFrame(function(){setTimeout(function(){
     var t=fim-Date.now();
     if(t<=0){ document.body.classList.add('fim'); clearInterval(timer); return }
     var d=Math.floor(t/864e5),h=Math.floor(t%864e5/36e5),m=Math.floor(t%36e5/6e4),s=Math.floor(t%6e4/1e3);
-    $('[data-mini]').textContent=(d?d+'d ':'')+p(h)+':'+p(m)+':'+p(s);
     $('[data-t=d]').textContent=p(d);$('[data-t=h]').textContent=p(h);$('[data-t=m]').textContent=p(m);$('[data-t=s]').textContent=p(s);
   }
   timer=setInterval(tick,1000); tick();
+
+  // data de hoje na barra do topo (horário de Brasília)
+  var hj=$('[data-hoje]'); if(hj) hj.textContent=new Date().toLocaleDateString('pt-BR',{day:'2-digit',month:'2-digit',timeZone:'America/Sao_Paulo'});
 
   // varal de luzes do topo
   var vr=$('.varal'), larg=0;
